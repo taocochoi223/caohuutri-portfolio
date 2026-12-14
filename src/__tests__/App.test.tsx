@@ -14,6 +14,7 @@ describe('Cao Huu Tri Portfolio App', () => {
     render(<App />);
 
     expect(screen.getByRole('heading', { level: 1, name: /Cao Hữu Trí/i })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: /Cao Hữu Trí/i })).toHaveAttribute('src', '/avatar.jpg');
     expect(screen.getByText(/Lập trình viên Backend \(\.NET 8 & PostgreSQL\)/i)).toBeInTheDocument();
     expect(screen.getByText('620+')).toBeInTheDocument();
     expect(screen.getByText('1,821')).toBeInTheDocument();

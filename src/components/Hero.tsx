@@ -29,13 +29,24 @@ export function Hero({ profile, lang }: HeroProps) {
               {profile.availabilityBadge[lang]}
             </div>
 
-            <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-5xl dark:text-white">
-              {profile.fullName}
-            </h1>
+            <div className="flex items-center gap-4 sm:gap-5">
+              {profile.avatarUrl && (
+                <img
+                  src={profile.avatarUrl}
+                  alt={profile.fullName}
+                  className="h-16 w-16 shrink-0 rounded-2xl object-cover object-top shadow-sm ring-2 ring-slate-200 sm:h-20 sm:w-20 dark:ring-slate-700"
+                />
+              )}
+              <div>
+                <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-5xl dark:text-white">
+                  {profile.fullName}
+                </h1>
 
-            <p className="mt-3 font-mono text-base font-medium text-sky-600 sm:text-lg dark:text-sky-400">
-              {profile.headlineRole[lang]}
-            </p>
+                <p className="mt-2 font-mono text-base font-medium text-sky-600 sm:text-lg dark:text-sky-400">
+                  {profile.headlineRole[lang]}
+                </p>
+              </div>
+            </div>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-300">
               {profile.heroSummary[lang]}

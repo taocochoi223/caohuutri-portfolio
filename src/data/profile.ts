@@ -34,6 +34,7 @@ export const profile: ProfileData = {
   linkedinUrl: '',
   // Place your CV file at public/cv.pdf and set cvUrl: '/cv.pdf' to show the Download CV button.
   cvUrl: '',
+  avatarUrl: '/avatar.jpg',
   education: {
     school: {
       en: 'FPT University',

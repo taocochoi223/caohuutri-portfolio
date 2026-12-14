@@ -76,6 +76,7 @@ export interface ProfileData {
   linkedinUrl: string;
   // Drop your PDF at public/cv.pdf and set cvUrl: '/cv.pdf' to activate the Download CV button.
   cvUrl: string;
+  avatarUrl?: string;
   education: {
     school: LocalizedText;
     degree: LocalizedText;
