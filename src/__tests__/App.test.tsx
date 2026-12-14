@@ -90,7 +90,7 @@ describe('Cao Huu Tri Portfolio App', () => {
     const copyButton = screen.getByRole('button', { name: /Copy Email/i });
     await user.click(copyButton);
 
-    expect(writeText).toHaveBeenCalledWith('caohuutritl1234@gmail.com');
+    expect(writeText).toHaveBeenCalledWith('caohuutri.contact@gmail.com');
     expect(screen.getByRole('button', { name: /Copied!/i })).toBeInTheDocument();
   });
 });

@@ -27,7 +27,7 @@ export const profile: ProfileData = {
     en: 'Vietnam',
     vi: 'Việt Nam',
   },
-  email: 'caohuutritl1234@gmail.com',
+  email: 'caohuutri.contact@gmail.com',
   githubUrl: 'https://github.com/taocochoi223',
   githubHandle: '@taocochoi223',
   // Set your LinkedIn URL here when available (e.g. 'https://www.linkedin.com/in/caohuutri')
