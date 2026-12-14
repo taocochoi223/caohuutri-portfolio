@@ -13,12 +13,12 @@ import { Footer } from './components/Footer';
 export function App() {
   const [lang, setLang] = useState<Language>(() => {
     const saved = window.localStorage.getItem('portfolio_lang');
-    return saved === 'vi' ? 'vi' : 'en';
+    return saved === 'en' ? 'en' : 'vi';
   });
 
   const [theme, setTheme] = useState<Theme>(() => {
     const saved = window.localStorage.getItem('portfolio_theme');
-    return saved === 'light' ? 'light' : 'dark';
+    return saved === 'dark' ? 'dark' : 'light';
   });
 
   useEffect(() => {

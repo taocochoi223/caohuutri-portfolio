@@ -6,15 +6,15 @@ import App from '../App';
 describe('Cao Huu Tri Portfolio App', () => {
   beforeEach(() => {
     window.localStorage.clear();
-    document.documentElement.className = 'dark';
-    document.documentElement.lang = 'en';
+    document.documentElement.className = '';
+    document.documentElement.lang = 'vi';
   });
 
-  it('renders identity, headline metrics, and both featured case studies', () => {
+  it('renders identity, headline metrics, and both featured case studies in Vietnamese by default', () => {
     render(<App />);
 
     expect(screen.getByRole('heading', { level: 1, name: /Cao Hữu Trí/i })).toBeInTheDocument();
-    expect(screen.getByText(/Backend Developer \(\.NET 8 & PostgreSQL\)/i)).toBeInTheDocument();
+    expect(screen.getByText(/Lập trình viên Backend \(\.NET 8 & PostgreSQL\)/i)).toBeInTheDocument();
     expect(screen.getByText('620+')).toBeInTheDocument();
     expect(screen.getByText('1,821')).toBeInTheDocument();
 
@@ -22,38 +22,38 @@ describe('Cao Huu Tri Portfolio App', () => {
     expect(screen.getByRole('heading', { level: 3, name: 'V-Closet' })).toBeInTheDocument();
   });
 
-  it('switches language between EN and VI and updates UI headings', async () => {
+  it('switches language between VI and EN and updates UI headings', async () => {
     const user = userEvent.setup();
     render(<App />);
-
-    expect(
-      screen.getByRole('heading', { level: 2, name: /Production-Architected Systems/i })
-    ).toBeInTheDocument();
-
-    const langToggle = screen.getByRole('button', { name: /Switch language to Vietnamese/i });
-    await user.click(langToggle);
 
     expect(
       screen.getByRole('heading', { level: 2, name: /Các Hệ thống Thiết kế Chuẩn Production/i })
     ).toBeInTheDocument();
-    expect(document.documentElement.lang).toBe('vi');
+
+    const langToggle = screen.getByRole('button', { name: /Chuyển sang tiếng Anh/i });
+    await user.click(langToggle);
+
+    expect(
+      screen.getByRole('heading', { level: 2, name: /Production-Architected Systems/i })
+    ).toBeInTheDocument();
+    expect(document.documentElement.lang).toBe('en');
   });
 
-  it('toggles theme between dark and light mode on documentElement', async () => {
+  it('defaults to light mode and toggles theme to dark mode and back on documentElement', async () => {
     const user = userEvent.setup();
     render(<App />);
 
-    expect(document.documentElement.classList.contains('dark')).toBe(true);
-
-    const themeButton = screen.getByRole('button', { name: /Switch to light theme/i });
-    await user.click(themeButton);
-
     expect(document.documentElement.classList.contains('dark')).toBe(false);
 
-    const darkButton = screen.getByRole('button', { name: /Switch to dark theme/i });
+    const darkButton = screen.getByRole('button', { name: /Chuyển sang giao diện tối/i });
     await user.click(darkButton);
 
     expect(document.documentElement.classList.contains('dark')).toBe(true);
+
+    const lightButton = screen.getByRole('button', { name: /Chuyển sang giao diện sáng/i });
+    await user.click(lightButton);
+
+    expect(document.documentElement.classList.contains('dark')).toBe(false);
   });
 
   it('switches engineering deep-dive tabs in both HR Connect and V-Closet', async () => {
@@ -61,20 +61,20 @@ describe('Cao Huu Tri Portfolio App', () => {
     render(<App />);
 
     const hrTablist = screen.getByRole('tablist', { name: /HR Connect engineering deep-dives/i });
-    const dedupTab = within(hrTablist).getByRole('tab', { name: /2-Layer Dedup & Concurrency/i });
+    const dedupTab = within(hrTablist).getByRole('tab', { name: /Chống trùng 2 lớp & Concurrency/i });
     await user.click(dedupTab);
 
     expect(dedupTab).toHaveAttribute('aria-selected', 'true');
-    const hrPanel = screen.getByRole('tabpanel', { name: /2-Layer Dedup & Concurrency/i });
-    expect(within(hrPanel).getByText(/Layer 1 \(Synchronous\)/i)).toBeInTheDocument();
+    const hrPanel = screen.getByRole('tabpanel', { name: /Chống trùng 2 lớp & Concurrency/i });
+    expect(within(hrPanel).getByText(/Lớp 1 \(Đồng bộ\)/i)).toBeInTheDocument();
 
     const vcTablist = screen.getByRole('tablist', { name: /V-Closet engineering deep-dives/i });
-    const notifTab = within(vcTablist).getByRole('tab', { name: /Multi-Channel Notifications/i });
+    const notifTab = within(vcTablist).getByRole('tab', { name: /Thông báo Đa kênh/i });
     await user.click(notifTab);
 
     expect(notifTab).toHaveAttribute('aria-selected', 'true');
-    const vcPanel = screen.getByRole('tabpanel', { name: /Multi-Channel Notifications/i });
-    expect(within(vcPanel).getByText(/FirebaseAdmin \(FCM\)/i)).toBeInTheDocument();
+    const vcPanel = screen.getByRole('tabpanel', { name: /Thông báo Đa kênh/i });
+    expect(within(vcPanel).getByText(/FirebaseAdmin FCM/i)).toBeInTheDocument();
   });
 
   it('updates Copy Email button feedback state when clicked', async () => {
@@ -87,10 +87,10 @@ describe('Cao Huu Tri Portfolio App', () => {
 
     render(<App />);
 
-    const copyButton = screen.getByRole('button', { name: /Copy Email/i });
+    const copyButton = screen.getByRole('button', { name: /Sao chép Email/i });
     await user.click(copyButton);
 
     expect(writeText).toHaveBeenCalledWith('caohuutri.contact@gmail.com');
-    expect(screen.getByRole('button', { name: /Copied!/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Đã sao chép!/i })).toBeInTheDocument();
   });
 });
