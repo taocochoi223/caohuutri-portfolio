@@ -295,7 +295,7 @@ export const profile: ProfileData = {
         en: 'Startup Project — EXE201',
         vi: 'Dự án Khởi nghiệp — EXE201',
       },
-      period: '05/2026 – 06/2026',
+      period: '05/2026 – 08/2026',
       role: {
         en: 'Lead Backend Developer',
         vi: 'Lead Backend Developer',
@@ -534,7 +534,7 @@ export const profile: ProfileData = {
     },
     {
       id: 'exe201',
-      period: '05/2026 – 06/2026',
+      period: '05/2026 – 08/2026',
       title: {
         en: 'V-Closet — Startup Project (EXE201)',
         vi: 'V-Closet — Dự án Khởi nghiệp (EXE201)',
