@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Check, Copy, ExternalLink, Github, Linkedin, Mail, MapPin } from 'lucide-react';
+import { Check, Copy, ExternalLink, Github, Linkedin, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { Language, ProfileData } from '../types/portfolio';
 import { uiCopy } from '../data/uiCopy';
 
@@ -76,6 +76,35 @@ export function ContactSection({ profile, lang }: ContactSectionProps) {
                   {profile.email}
                 </div>
               </div>
+
+              {profile.phone && (
+                <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
+                  <div>
+                    <div className="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                      {copy.phoneZaloLabel}
+                    </div>
+                    <a
+                      href={`tel:${profile.phone}`}
+                      className="mt-1 inline-flex items-center gap-1.5 font-mono text-sm font-medium text-slate-900 transition-colors hover:text-sky-600 dark:text-slate-100 dark:hover:text-sky-400"
+                    >
+                      <Phone className="h-3.5 w-3.5 text-slate-500 dark:text-slate-400" />
+                      <span>{profile.phoneDisplay ?? profile.phone}</span>
+                    </a>
+                  </div>
+
+                  {profile.zaloUrl && (
+                    <a
+                      href={profile.zaloUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-sky-500/30 bg-sky-500/10 px-3 py-1.5 font-mono text-xs font-semibold text-sky-700 transition-colors hover:bg-sky-500/20 dark:text-sky-300"
+                    >
+                      <MessageCircle className="h-3.5 w-3.5" />
+                      <span>{copy.openZalo}</span>
+                    </a>
+                  )}
+                </div>
+              )}
 
               <a
                 href={profile.githubUrl}

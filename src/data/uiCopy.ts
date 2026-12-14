@@ -59,6 +59,8 @@ export const uiCopy: Record<
       copyEmail: string;
       copiedEmail: string;
       sendEmail: string;
+      phoneZaloLabel: string;
+      openZalo: string;
       githubLabel: string;
       linkedinLabel: string;
       locationLabel: string;
@@ -130,6 +132,8 @@ export const uiCopy: Record<
       copyEmail: 'Copy Email',
       copiedEmail: 'Copied!',
       sendEmail: 'Send Email',
+      phoneZaloLabel: 'Phone / Zalo',
+      openZalo: 'Chat on Zalo',
       githubLabel: 'GitHub Profile',
       linkedinLabel: 'LinkedIn',
       locationLabel: 'Location',
@@ -200,6 +204,8 @@ export const uiCopy: Record<
       copyEmail: 'Sao chép Email',
       copiedEmail: 'Đã sao chép!',
       sendEmail: 'Gửi Email',
+      phoneZaloLabel: 'Điện thoại / Zalo',
+      openZalo: 'Nhắn Zalo',
       githubLabel: 'Trang GitHub',
       linkedinLabel: 'LinkedIn',
       locationLabel: 'Khu vực',

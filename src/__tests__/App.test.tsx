@@ -101,5 +101,14 @@ describe('Cao Huu Tri Portfolio App', () => {
 
     expect(writeText).toHaveBeenCalledWith('caohuutri.contact@gmail.com');
     expect(screen.getByRole('button', { name: /Đã sao chép!/i })).toBeInTheDocument();
+
+    expect(screen.getByRole('link', { name: /0356 702 429/i })).toHaveAttribute(
+      'href',
+      'tel:0356702429'
+    );
+    expect(screen.getByRole('link', { name: /Nhắn Zalo/i })).toHaveAttribute(
+      'href',
+      'https://zalo.me/0356702429'
+    );
   });
 });

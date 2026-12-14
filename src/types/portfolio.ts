@@ -79,6 +79,9 @@ export interface ProfileData {
   heroSummary: LocalizedText;
   location: LocalizedText;
   email: string;
+  phone?: string;
+  phoneDisplay?: string;
+  zaloUrl?: string;
   githubUrl: string;
   githubHandle: string;
   // Leave empty until LinkedIn URL is ready; UI renders it automatically once populated.

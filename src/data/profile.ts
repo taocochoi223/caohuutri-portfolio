@@ -28,6 +28,9 @@ export const profile: ProfileData = {
     vi: 'Việt Nam',
   },
   email: 'caohuutri.contact@gmail.com',
+  phone: '0356702429',
+  phoneDisplay: '0356 702 429',
+  zaloUrl: 'https://zalo.me/0356702429',
   githubUrl: 'https://github.com/taocochoi223',
   githubHandle: '@taocochoi223',
   // Set your LinkedIn URL here when available (e.g. 'https://www.linkedin.com/in/caohuutri')
