@@ -61,20 +61,20 @@ export const profile: ProfileData = {
     focus: '.NET 8 Minimal/Web API • Clean Architecture • CQRS',
     architecture: 'PostgreSQL 16 • Advisory Locks • SignalR • R2 / S3',
     integrations: 'VNPay • PayOS • Firebase FCM • Resend • OAuth',
-    verifiedScale: '880+ commits | 1,821 BE tests | Blue/Green CD',
+    verifiedScale: '620+ commits | 1,821 BE tests | Blue/Green CD',
     status: 'READY_FOR_BACKEND_TEAMS',
   },
   metrics: [
     {
       id: 'commits',
-      value: '880+',
+      value: '620+',
       label: {
-        en: 'Git Commits',
-        vi: 'Git Commits',
+        en: 'Non-Merge Commits',
+        vi: 'Commits Code Thực',
       },
       detail: {
-        en: '#1 contributor across HR Connect (725) & V-Closet (157)',
-        vi: '#1 contributor tại HR Connect (725) & V-Closet (157)',
+        en: '#1 contributor on main across HR Connect (520+) & V-Closet (95+)',
+        vi: '#1 contributor trên nhánh main tại HR Connect (520+) & V-Closet (95+)',
       },
     },
     {
@@ -136,8 +136,8 @@ export const profile: ProfileData = {
         vi: 'Nhóm 5 thành viên • Đại học FPT',
       },
       contributionStat: {
-        en: '725 commits (#1 contributor)',
-        vi: '725 commits (#1 contributor)',
+        en: '520+ non-merge commits (#1 contributor)',
+        vi: '520+ commits code thực (#1 contributor)',
       },
       repoUrl: 'https://github.com/hoangqui794/hr-connect',
       repoNote: {
@@ -301,8 +301,8 @@ export const profile: ProfileData = {
         vi: 'Nhóm Khởi nghiệp Đa nền tảng (API, Web, Mobile)',
       },
       contributionStat: {
-        en: '157 backend commits (#1 contributor)',
-        vi: '157 backend commits (#1 contributor)',
+        en: '95+ non-merge commits (#1 contributor)',
+        vi: '95+ commits code thực (#1 contributor)',
       },
       repoUrl: 'https://github.com/taocochoi223/V-ClosetProject',
       repoNote: {
@@ -523,8 +523,8 @@ export const profile: ProfileData = {
         vi: 'Đại học FPT • Nhóm 5 thành viên',
       },
       description: {
-        en: 'Led Backend Clean Architecture & CQRS setup, Auth/RBAC, Cloudflare R2 storage, 2-layer candidate deduplication with PostgreSQL advisory locks, SignalR sync, xUnit testing, and Blue/Green CI/CD (725 commits).',
-        vi: 'Chủ trì thiết kế Backend Clean Architecture & CQRS, Auth/RBAC, lưu trữ Cloudflare R2, chống trùng hồ sơ 2 lớp với advisory lock PostgreSQL, đồng bộ SignalR, kiểm thử xUnit và triển khai Blue/Green CI/CD (725 commits).',
+        en: 'Led Backend Clean Architecture & CQRS setup, Auth/RBAC, Cloudflare R2 storage, 2-layer candidate deduplication with PostgreSQL advisory locks, SignalR sync, xUnit testing, and Blue/Green CI/CD (520+ non-merge commits).',
+        vi: 'Chủ trì thiết kế Backend Clean Architecture & CQRS, Auth/RBAC, lưu trữ Cloudflare R2, chống trùng hồ sơ 2 lớp với advisory lock PostgreSQL, đồng bộ SignalR, kiểm thử xUnit và triển khai Blue/Green CI/CD (520+ commits code thực).',
       },
       tags: ['.NET 8', 'CQRS', 'PostgreSQL', 'xUnit', 'Blue/Green CD'],
     },
@@ -540,8 +540,8 @@ export const profile: ProfileData = {
         vi: 'Đại học FPT • Nhóm Khởi nghiệp',
       },
       description: {
-        en: 'Acted as Lead Backend Developer (#1 contributor with 157 commits) implementing PayOS webhooks, manual bank transfer workflows, subscriptions, multi-channel notifications (SignalR + FCM + Resend), and Admin Dashboard analytics.',
-        vi: 'Đảm nhiệm Lead Backend Developer (#1 contributor với 157 commits): tích hợp PayOS webhook, duyệt chuyển khoản thủ công, gói Premium, thông báo đa kênh (SignalR + FCM + Resend) và Admin Dashboard.',
+        en: 'Acted as Lead Backend Developer (#1 contributor with 95+ non-merge commits) implementing PayOS webhooks, manual bank transfer workflows, subscriptions, multi-channel notifications (SignalR + FCM + Resend), and Admin Dashboard analytics.',
+        vi: 'Đảm nhiệm Lead Backend Developer (#1 contributor với 95+ commits code thực): tích hợp PayOS webhook, duyệt chuyển khoản thủ công, gói Premium, thông báo đa kênh (SignalR + FCM + Resend) và Admin Dashboard.',
       },
       tags: ['ASP.NET Core 8', 'PayOS', 'SignalR', 'Firebase FCM', 'Google OAuth'],
     },

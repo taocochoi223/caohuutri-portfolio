@@ -15,7 +15,7 @@ describe('Cao Huu Tri Portfolio App', () => {
 
     expect(screen.getByRole('heading', { level: 1, name: /Cao Hữu Trí/i })).toBeInTheDocument();
     expect(screen.getByText(/Backend Developer \(\.NET 8 & PostgreSQL\)/i)).toBeInTheDocument();
-    expect(screen.getByText('880+')).toBeInTheDocument();
+    expect(screen.getByText('620+')).toBeInTheDocument();
     expect(screen.getByText('1,821')).toBeInTheDocument();
 
     expect(screen.getByRole('heading', { level: 3, name: 'HR Connect' })).toBeInTheDocument();
