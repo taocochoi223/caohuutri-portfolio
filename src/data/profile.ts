@@ -20,8 +20,8 @@ export const profile: ProfileData = {
     vi: 'Sẵn sàng cho vị trí Backend .NET Developer',
   },
   heroSummary: {
-    en: 'Final-year Software Engineering student at FPT University and #1 contributor across two production-architected systems. I specialize in Backend engineering with .NET 8 Clean Architecture, CQRS, concurrency-safe PostgreSQL workflows, payment/cloud integrations, xUnit testing, and zero-downtime Docker CI/CD.',
-    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Tôi chuyên sâu về Backend .NET 8 Clean Architecture, CQRS, xử lý đồng thời trên PostgreSQL, tích hợp thanh toán/cloud, kiểm thử xUnit và triển khai Docker CI/CD không gián đoạn.',
+    en: 'Final-year Software Engineering student at FPT University and #1 contributor across two production-architected systems. I specialize in Backend engineering with .NET 8 Clean Architecture, CQRS, concurrency-safe PostgreSQL workflows, payment/cloud integrations, xUnit testing, and zero-downtime Docker CI/CD. I also have working familiarity with React & TypeScript to integrate APIs, debug real-time flows end-to-end, and support admin/portal UI delivery when needed.',
+    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Tôi chuyên sâu về Backend .NET 8 Clean Architecture, CQRS, xử lý đồng thời trên PostgreSQL, tích hợp thanh toán/cloud, kiểm thử xUnit và triển khai Docker CI/CD không gián đoạn. Bên cạnh đó, tôi có nền tảng làm việc với React & TypeScript ở mức tích hợp API, kiểm thử luồng realtime end-to-end và hỗ trợ dựng/chỉnh sửa giao diện quản trị khi team cần.',
   },
   location: {
     en: 'Vietnam',
@@ -220,12 +220,12 @@ export const profile: ProfileData = {
             en: [
               'Layer 1 (Synchronous): Normalized Email/Phone matching serialized with PostgreSQL pg_advisory_xact_lock to block duplicate submissions with 409 Conflict.',
               'Layer 2 (Cross-Profile): Combined binary CV SHA-256 fingerprinting and HMAC-SHA256 normalized name hashes to flag high-risk duplicate cases.',
-              'Exposed Admin duplicate review & soft-merge APIs guarded by optimistic ConcurrencyToken and SELECT ... FOR UPDATE locks, pushing real-time SignalR sync events.',
+              'Exposed Admin duplicate review & soft-merge APIs guarded by optimistic ConcurrencyToken and SELECT ... FOR UPDATE locks, and wired real-time SignalR sync events into the React/TypeScript admin comparison flow.',
             ],
             vi: [
               'Lớp 1 (Đồng bộ): Chuẩn hóa Email/SĐT và tuần tự hóa giao dịch bằng PostgreSQL pg_advisory_xact_lock, chặn trùng tức thời với mã 409 Conflict.',
               'Lớp 2 (Liên hồ sơ): Kết hợp dấu vân tay nhị phân PDF (SHA-256) và mã băm họ tên chuẩn hóa HMAC-SHA256 để phát hiện ca nghi trùng.',
-              'Thiết kế API đối soát & hợp nhất hồ sơ trùng cho Admin với khóa lạc quan ConcurrencyToken, SELECT ... FOR UPDATE và đẩy sự kiện đồng bộ realtime qua SignalR.',
+              'Thiết kế API đối soát & hợp nhất hồ sơ trùng cho Admin với ConcurrencyToken và SELECT ... FOR UPDATE, đồng thời phối hợp tích hợp sự kiện SignalR realtime vào luồng giao diện so sánh hồ sơ trên React/TypeScript.',
             ],
           },
           techFocus: ['pg_advisory_xact_lock', 'SHA-256 & HMAC', 'FOR UPDATE', 'ConcurrencyToken', 'SignalR'],
@@ -493,19 +493,20 @@ export const profile: ProfileData = {
     {
       id: 'testing',
       title: {
-        en: 'Testing & Engineering Discipline',
-        vi: 'Kiểm thử & Quy trình Kỹ thuật',
+        en: 'Testing & Cross-Functional Delivery',
+        vi: 'Kiểm thử & Phối hợp End-to-End',
       },
       description: {
-        en: 'Treating automated tests, security checks, and architecture documentation as first-class deliverables.',
-        vi: 'Coi trọng kiểm thử tự động, kiểm soát bảo mật và tài liệu kiến trúc ngay trong quy trình code.',
+        en: 'Treating automated tests, architecture docs, and practical frontend API integration as part of reliable backend delivery.',
+        vi: 'Đề cao kiểm thử tự động, tài liệu kiến trúc và khả năng phối hợp tích hợp API phía Frontend để bàn giao tính năng trọn vẹn.',
       },
       coreItems: ['xUnit Unit & Integration Tests', 'Git-Flow', 'Clean Code'],
       supportingItems: [
         'PR Quality Gates',
         'Architecture & ERD Docs',
         'Audit Trail Logging',
-        'AI-Assisted Admin UI Prototyping (React/TS)',
+        'React / TypeScript (API Integration)',
+        'TanStack Query & SignalR Client (Working Knowledge)',
       ],
     },
   ],
