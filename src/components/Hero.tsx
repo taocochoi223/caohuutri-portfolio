@@ -111,9 +111,9 @@ export function Hero({ profile, lang }: HeroProps) {
                     <span className="text-slate-200">"{profile.terminalSnapshot.architecture}"</span>
                   </div>
                   <div>
-                    <span className="text-sky-400">frontend_stack</span>
+                    <span className="text-sky-400">integrations</span>
                     <span className="text-slate-500">: </span>
-                    <span className="text-slate-200">"{profile.terminalSnapshot.primaryStack}"</span>
+                    <span className="text-slate-200">"{profile.terminalSnapshot.integrations}"</span>
                   </div>
                   <div>
                     <span className="text-sky-400">verified_scale</span>

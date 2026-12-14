@@ -90,7 +90,7 @@ export interface ProfileData {
     command: string;
     focus: string;
     architecture: string;
-    primaryStack: string;
+    integrations: string;
     verifiedScale: string;
     status: string;
   };

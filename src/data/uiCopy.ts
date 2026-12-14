@@ -105,7 +105,7 @@ export const uiCopy: Record<
       eyebrow: 'TECHNICAL CAPABILITIES',
       title: 'Engineering Stack & Practices',
       subtitle:
-        'Grouped by responsibility across API design, database concurrency, modern React interfaces, cloud infrastructure, and automated testing.',
+        'Grouped by responsibility across API design, database concurrency, third-party integrations, DevOps automation, and automated testing.',
       coreLabel: 'Core',
       alsoUsedLabel: 'Production Patterns & Tools',
     },
@@ -121,7 +121,7 @@ export const uiCopy: Record<
       eyebrow: 'GET IN TOUCH',
       title: 'Let’s Build Reliable Software Together',
       subtitle:
-        'Currently looking for Backend (.NET) or Full-Stack (.NET + React) opportunities where clean architecture, data integrity, and ownership matter.',
+        'Currently looking for Backend (.NET / C#) Developer opportunities where clean architecture, data integrity, and ownership matter.',
       emailLabel: 'Direct Email',
       copyEmail: 'Copy Email',
       copiedEmail: 'Copied!',
@@ -173,7 +173,7 @@ export const uiCopy: Record<
       eyebrow: 'NĂNG LỰC KỸ THUẬT',
       title: 'Công nghệ & Quy trình Phát triển',
       subtitle:
-        'Phân loại theo từng lớp trách nhiệm: thiết kế API, xử lý đồng thời CSDL, giao diện React, hạ tầng Cloud và kiểm thử tự động.',
+        'Phân loại theo từng lớp trách nhiệm: thiết kế API, xử lý đồng thời CSDL, tích hợp dịch vụ ngoài, DevOps và kiểm thử tự động.',
       coreLabel: 'Trọng tâm',
       alsoUsedLabel: 'Mẫu thiết kế & Công cụ thực chiến',
     },
@@ -189,7 +189,7 @@ export const uiCopy: Record<
       eyebrow: 'KẾT NỐI',
       title: 'Sẵn sàng Đồng hành cùng Đội ngũ Phát triển',
       subtitle:
-        'Đang tìm kiếm cơ hội ở vị trí Backend (.NET) hoặc Full-Stack (.NET + React) tại các đội ngũ đề cao Clean Architecture, chất lượng code và kiểm thử.',
+        'Đang tìm kiếm cơ hội ở vị trí Backend (.NET / C#) Developer tại các đội ngũ đề cao Clean Architecture, toàn vẹn dữ liệu và kiểm thử.',
       emailLabel: 'Email trực tiếp',
       copyEmail: 'Sao chép Email',
       copiedEmail: 'Đã sao chép!',

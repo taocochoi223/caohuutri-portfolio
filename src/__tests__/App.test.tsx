@@ -14,7 +14,7 @@ describe('Cao Huu Tri Portfolio App', () => {
     render(<App />);
 
     expect(screen.getByRole('heading', { level: 1, name: /Cao Hữu Trí/i })).toBeInTheDocument();
-    expect(screen.getByText(/Backend-Focused Full-Stack Developer/i)).toBeInTheDocument();
+    expect(screen.getByText(/Backend Developer \(\.NET 8 & PostgreSQL\)/i)).toBeInTheDocument();
     expect(screen.getByText('880+')).toBeInTheDocument();
     expect(screen.getByText('1,821')).toBeInTheDocument();
 

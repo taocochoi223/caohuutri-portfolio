@@ -1,4 +1,4 @@
-import { Cloud, Code2, Database, Server, ShieldCheck } from 'lucide-react';
+import { Cloud, Database, Plug, Server, ShieldCheck } from 'lucide-react';
 import { Language, SkillGroup } from '../types/portfolio';
 import { uiCopy } from '../data/uiCopy';
 
@@ -10,7 +10,7 @@ interface SkillsSectionProps {
 const iconMap: Record<string, typeof Server> = {
   backend: Server,
   database: Database,
-  frontend: Code2,
+  integrations: Plug,
   'devops-cloud': Cloud,
   testing: ShieldCheck,
 };

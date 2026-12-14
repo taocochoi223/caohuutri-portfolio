@@ -12,16 +12,16 @@ export const profile: ProfileData = {
     vi: 'Cao Hữu Trí',
   },
   headlineRole: {
-    en: 'Backend-Focused Full-Stack Developer (.NET 8 & React)',
-    vi: 'Lập trình viên Full-Stack chuyên sâu Backend (.NET 8 & React)',
+    en: 'Backend Developer (.NET 8 & PostgreSQL)',
+    vi: 'Lập trình viên Backend (.NET 8 & PostgreSQL)',
   },
   availabilityBadge: {
-    en: 'Open to Backend .NET & Full-Stack Roles',
-    vi: 'Sẵn sàng cho vị trí Backend .NET & Full-Stack',
+    en: 'Open to Backend .NET Developer Roles',
+    vi: 'Sẵn sàng cho vị trí Backend .NET Developer',
   },
   heroSummary: {
-    en: 'Final-year Software Engineering student at FPT University and #1 contributor across two production-architected platforms. I design Clean Architecture .NET 8 backends, concurrency-safe PostgreSQL workflows, modern React + TypeScript interfaces, and zero-downtime Docker CI/CD pipelines.',
-    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Thế mạnh của tôi là Backend .NET 8 Clean Architecture, xử lý đồng thời trên PostgreSQL, giao diện React + TypeScript và triển khai Docker CI/CD không gián đoạn.',
+    en: 'Final-year Software Engineering student at FPT University and #1 contributor across two production-architected systems. I specialize in Backend engineering with .NET 8 Clean Architecture, CQRS, concurrency-safe PostgreSQL workflows, payment/cloud integrations, xUnit testing, and zero-downtime Docker CI/CD.',
+    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Tôi chuyên sâu về Backend .NET 8 Clean Architecture, CQRS, xử lý đồng thời trên PostgreSQL, tích hợp thanh toán/cloud, kiểm thử xUnit và triển khai Docker CI/CD không gián đoạn.',
   },
   location: {
     en: 'Vietnam',
@@ -58,11 +58,11 @@ export const profile: ProfileData = {
   },
   terminalSnapshot: {
     command: 'whoami --engineering-profile',
-    focus: '.NET 8 Minimal API • Clean Architecture • CQRS',
-    architecture: 'PostgreSQL 16 • Advisory Locks • SignalR • R2',
-    primaryStack: 'React 18 • TypeScript • TanStack Query • Tailwind',
+    focus: '.NET 8 Minimal/Web API • Clean Architecture • CQRS',
+    architecture: 'PostgreSQL 16 • Advisory Locks • SignalR • R2 / S3',
+    integrations: 'VNPay • PayOS • Firebase FCM • Resend • OAuth',
     verifiedScale: '880+ commits | 1,821 BE tests | Blue/Green CD',
-    status: 'READY_FOR_PRODUCTION_TEAMS',
+    status: 'READY_FOR_BACKEND_TEAMS',
   },
   metrics: [
     {
@@ -85,8 +85,8 @@ export const profile: ProfileData = {
         vi: 'Unit & Integration Tests (BE)',
       },
       detail: {
-        en: 'Paired with 128 Frontend test files in HR Connect',
-        vi: 'Kết hợp cùng 128 file test Frontend trong HR Connect',
+        en: 'Backend xUnit coverage across domain, CQRS handlers, and repositories in HR Connect',
+        vi: 'Kiểm thử Backend xUnit cho domain, CQRS handlers và repositories tại HR Connect',
       },
     },
     {
@@ -128,8 +128,8 @@ export const profile: ProfileData = {
       },
       period: '09/2026 – 12/2026',
       role: {
-        en: 'Core Backend Developer, System Architect, DevOps & Full-Stack Contributor',
-        vi: 'Core Backend Developer, Kiến trúc Hệ thống, DevOps & Full-Stack',
+        en: 'Core Backend Developer, System Architect & DevOps',
+        vi: 'Core Backend Developer, Kiến trúc Hệ thống & DevOps',
       },
       teamContext: {
         en: 'Team of 5 • FPT University',
@@ -154,7 +154,7 @@ export const profile: ProfileData = {
         '88 RBAC Permissions',
         '12 Background Workers',
         '1,821 BE Tests',
-        '128 FE Test Files',
+        'Blue/Green CD',
       ],
       techStack: [
         '.NET 8 Minimal API',
@@ -167,10 +167,8 @@ export const profile: ProfileData = {
         'Cloudflare R2',
         'VNPay',
         'Resend',
-        'React 18',
-        'TypeScript',
-        'Ant Design 5',
-        'TanStack Query',
+        'SkiaSharp & PdfPig',
+        'xUnit',
         'Docker',
         'Caddy',
         'GitHub Actions',
@@ -222,15 +220,15 @@ export const profile: ProfileData = {
             en: [
               'Layer 1 (Synchronous): Normalized Email/Phone matching serialized with PostgreSQL pg_advisory_xact_lock to block duplicate submissions with 409 Conflict.',
               'Layer 2 (Cross-Profile): Combined binary CV SHA-256 fingerprinting and HMAC-SHA256 normalized name hashes to flag high-risk duplicate cases.',
-              'Built the 50/50 split-screen Admin duplicate comparison workbench in React + TypeScript with SignalR real-time cache invalidation and optimistic ConcurrencyToken checks.',
+              'Exposed Admin duplicate review & soft-merge APIs guarded by optimistic ConcurrencyToken and SELECT ... FOR UPDATE locks, pushing real-time SignalR sync events.',
             ],
             vi: [
               'Lớp 1 (Đồng bộ): Chuẩn hóa Email/SĐT và tuần tự hóa giao dịch bằng PostgreSQL pg_advisory_xact_lock, chặn trùng tức thời với mã 409 Conflict.',
               'Lớp 2 (Liên hồ sơ): Kết hợp dấu vân tay nhị phân PDF (SHA-256) và mã băm họ tên chuẩn hóa HMAC-SHA256 để phát hiện ca nghi trùng.',
-              'Phát triển màn hình Admin đối soát & hợp nhất hồ sơ trùng chia đôi 50/50 trên React + TypeScript, đồng bộ cache realtime qua SignalR và ConcurrencyToken.',
+              'Thiết kế API đối soát & hợp nhất hồ sơ trùng cho Admin với khóa lạc quan ConcurrencyToken, SELECT ... FOR UPDATE và đẩy sự kiện đồng bộ realtime qua SignalR.',
             ],
           },
-          techFocus: ['pg_advisory_xact_lock', 'SHA-256 & HMAC', 'FOR UPDATE', 'SignalR', 'React Query'],
+          techFocus: ['pg_advisory_xact_lock', 'SHA-256 & HMAC', 'FOR UPDATE', 'ConcurrencyToken', 'SignalR'],
         },
         {
           id: 'auth-storage',
@@ -263,22 +261,22 @@ export const profile: ProfileData = {
             vi: 'Kiểm thử & Blue/Green CI/CD',
           },
           summary: {
-            en: 'Automated quality gates across backend, frontend, and Python AI service with zero-downtime production rollouts.',
-            vi: 'Tự động hóa kiểm định chất lượng toàn stack và triển khai production không gián đoạn với cơ chế tự rollback.',
+            en: 'Automated quality gates across backend services with zero-downtime production rollouts.',
+            vi: 'Tự động hóa kiểm định chất lượng Backend và triển khai production không gián đoạn với cơ chế tự rollback.',
           },
           highlights: {
             en: [
-              'Contributed to a comprehensive test suite covering 1,821 Backend xUnit tests, 128 Frontend Vitest files, and live R2/PostgreSQL integration checks.',
-              'Configured GitHub Actions CI workflows running build, lint, typecheck, coverage, and security audits before merges to dev and main.',
+              'Contributed heavily to the 1,821 Backend xUnit unit and integration test suite, including live Cloudflare R2 and PostgreSQL connectivity checks.',
+              'Configured GitHub Actions CI workflows running dotnet build, test coverage, and security audits before merges to dev and main.',
               'Set up Blue/Green Zero-Downtime Deployment with Docker Compose and Caddy upstream switching, gated by /health/live and /health/ready auto-rollback.',
             ],
             vi: [
-              'Đóng góp lớn vào bộ test gồm 1,821 Backend xUnit tests, 128 file test Frontend Vitest và integration test kết nối R2/PostgreSQL.',
-              'Thiết lập GitHub Actions CI chạy build, lint, typecheck, coverage và security audit trước khi merge vào dev và main.',
+              'Đóng góp lớn vào bộ 1,821 Backend xUnit unit & integration tests, bao gồm các bài kiểm thử kết nối thực tế tới Cloudflare R2 và PostgreSQL.',
+              'Thiết lập GitHub Actions CI chạy dotnet build, kiểm thử, coverage và security audit trước khi merge vào dev và main.',
               'Triển khai Blue/Green Zero-Downtime bằng Docker Compose + Caddy chuyển luồng upstream, kiểm tra /health/live & /health/ready kèm tự động rollback.',
             ],
           },
-          techFocus: ['xUnit (1,821)', 'Vitest (128)', 'GitHub Actions', 'Docker Compose', 'Caddy Blue/Green'],
+          techFocus: ['xUnit (1,821)', 'GitHub Actions', 'Docker Compose', 'Caddy Blue/Green', 'Healthcheck Rollback'],
         },
       ],
     },
@@ -295,8 +293,8 @@ export const profile: ProfileData = {
       },
       period: '05/2026 – 06/2026',
       role: {
-        en: 'Lead Backend Developer & Web Contributor',
-        vi: 'Lead Backend Developer & Web Contributor',
+        en: 'Lead Backend Developer',
+        vi: 'Lead Backend Developer',
       },
       teamContext: {
         en: 'Cross-Platform Startup Team (API, Web, Mobile)',
@@ -456,30 +454,41 @@ export const profile: ProfileData = {
       ],
     },
     {
-      id: 'frontend',
+      id: 'integrations',
       title: {
-        en: 'Frontend Engineering',
-        vi: 'Phát triển Giao diện Frontend',
+        en: 'API Integrations & Realtime',
+        vi: 'Tích hợp API & Realtime',
       },
       description: {
-        en: 'Building type-safe, responsive consoles synchronized with real-time backend events.',
-        vi: 'Xây dựng giao diện quản trị chặt chẽ kiểu dữ liệu, đồng bộ dữ liệu thời gian thực.',
+        en: 'Connecting payment gateways, cloud object storage, push channels, and document pipelines reliably.',
+        vi: 'Tích hợp cổng thanh toán, lưu trữ đám mây, kênh thông báo thời gian thực và xử lý tài liệu an toàn.',
       },
-      coreItems: ['React 18', 'TypeScript', 'Tailwind CSS', 'Vite'],
-      supportingItems: ['TanStack React Query v5', 'Ant Design 5', 'Zustand', 'SignalR Client'],
+      coreItems: ['SignalR', 'VNPay & PayOS Webhooks', 'Cloudflare R2 / AWS S3', 'Resend Email'],
+      supportingItems: [
+        'Firebase Admin (FCM)',
+        'Google OAuth',
+        'AndroidPublisher v3',
+        'JWT & Refresh Rotation',
+        'SkiaSharp / PdfPig',
+      ],
     },
     {
       id: 'devops-cloud',
       title: {
-        en: 'Cloud, DevOps & Integrations',
-        vi: 'Cloud, DevOps & Tích hợp Dịch vụ',
+        en: 'DevOps & Deployment',
+        vi: 'DevOps & Triển khai Hạ tầng',
       },
       description: {
-        en: 'Shipping containerized services with automated quality gates and payment/storage integrations.',
-        vi: 'Đóng gói container, tự động hóa kiểm thử/triển khai và tích hợp thanh toán, lưu trữ đám mây.',
+        en: 'Shipping containerized backend services with automated quality gates and safe production rollouts.',
+        vi: 'Đóng gói container, tự động hóa kiểm thử/triển khai và vận hành production ổn định.',
       },
-      coreItems: ['Docker & Compose', 'GitHub Actions CI/CD', 'Cloudflare R2 / AWS S3', 'VNPay & PayOS'],
-      supportingItems: ['Caddy & Nginx', 'Blue/Green Deployment', 'Firebase FCM', 'Resend Email', 'Google OAuth'],
+      coreItems: ['Docker & Compose', 'GitHub Actions CI/CD', 'Caddy & Nginx'],
+      supportingItems: [
+        'Blue/Green Zero-Downtime',
+        'Healthcheck Auto-Rollback',
+        'Proxy-Aware Rate Limiting',
+        'Linux / Shell Scripting',
+      ],
     },
     {
       id: 'testing',
@@ -491,8 +500,13 @@ export const profile: ProfileData = {
         en: 'Treating automated tests, security checks, and architecture documentation as first-class deliverables.',
         vi: 'Coi trọng kiểm thử tự động, kiểm soát bảo mật và tài liệu kiến trúc ngay trong quy trình code.',
       },
-      coreItems: ['xUnit Unit & Integration Tests', 'Vitest & Testing Library', 'Git-Flow'],
-      supportingItems: ['Playwright E2E', 'PR Quality Gates', 'Architecture & ERD Docs', 'Audit Trail Logging'],
+      coreItems: ['xUnit Unit & Integration Tests', 'Git-Flow', 'Clean Code'],
+      supportingItems: [
+        'PR Quality Gates',
+        'Architecture & ERD Docs',
+        'Audit Trail Logging',
+        'AI-Assisted Admin UI Prototyping (React/TS)',
+      ],
     },
   ],
   milestones: [
@@ -508,10 +522,10 @@ export const profile: ProfileData = {
         vi: 'Đại học FPT • Nhóm 5 thành viên',
       },
       description: {
-        en: 'Led backend Clean Architecture & CQRS setup, authentication & Cloudflare R2 storage, 2-layer candidate deduplication with PostgreSQL advisory locks, admin duplicate review UI, and Blue/Green CI/CD automation (725 commits).',
-        vi: 'Chủ trì thiết kế kiến trúc Clean Architecture & CQRS, xác thực & lưu trữ Cloudflare R2, chống trùng hồ sơ 2 lớp với advisory lock PostgreSQL, giao diện Admin đối soát và triển khai Blue/Green CI/CD (725 commits).',
+        en: 'Led Backend Clean Architecture & CQRS setup, Auth/RBAC, Cloudflare R2 storage, 2-layer candidate deduplication with PostgreSQL advisory locks, SignalR sync, xUnit testing, and Blue/Green CI/CD (725 commits).',
+        vi: 'Chủ trì thiết kế Backend Clean Architecture & CQRS, Auth/RBAC, lưu trữ Cloudflare R2, chống trùng hồ sơ 2 lớp với advisory lock PostgreSQL, đồng bộ SignalR, kiểm thử xUnit và triển khai Blue/Green CI/CD (725 commits).',
       },
-      tags: ['.NET 8', 'CQRS', 'PostgreSQL', 'React 18', 'Blue/Green CD'],
+      tags: ['.NET 8', 'CQRS', 'PostgreSQL', 'xUnit', 'Blue/Green CD'],
     },
     {
       id: 'exe201',
