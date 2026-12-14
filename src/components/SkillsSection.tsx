@@ -40,10 +40,10 @@ export function SkillsSection({ skills, lang }: SkillsSectionProps) {
             return (
               <div
                 key={group.id}
-                className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/80"
+                className="card-interactive group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:-translate-y-1 dark:border-slate-800 dark:bg-slate-900/80"
               >
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-sky-500/30 bg-sky-500/10 text-sky-600 dark:text-sky-400">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-sky-500/30 bg-sky-500/10 text-sky-600 transition-transform duration-200 group-hover:scale-110 group-hover:bg-sky-500/15 dark:text-sky-400">
                     <Icon className="h-5 w-5" />
                   </div>
                   <h3 className="text-lg font-semibold text-slate-900 dark:text-white">
@@ -63,7 +63,7 @@ export function SkillsSection({ skills, lang }: SkillsSectionProps) {
                     {group.coreItems.map((item) => (
                       <span
                         key={item}
-                        className="rounded-lg border border-sky-500/30 bg-sky-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-sky-700 dark:text-sky-300"
+                        className="rounded-lg border border-sky-500/30 bg-sky-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-sky-700 transition-colors duration-150 group-hover:border-sky-500/45 dark:text-sky-300"
                       >
                         {item}
                       </span>
@@ -79,7 +79,7 @@ export function SkillsSection({ skills, lang }: SkillsSectionProps) {
                     {group.supportingItems.map((item) => (
                       <span
                         key={item}
-                        className="rounded-md border border-slate-200 bg-slate-50 px-2 py-1 text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300"
+                        className="rounded-md border border-slate-200 bg-slate-50 px-2 py-1 text-xs text-slate-700 transition-colors duration-150 hover:border-sky-400/50 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300"
                       >
                         {item}
                       </span>

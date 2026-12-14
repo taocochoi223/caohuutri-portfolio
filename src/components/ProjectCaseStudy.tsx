@@ -32,7 +32,7 @@ export function ProjectCaseStudy({
     project.deepDives.find((tab) => tab.id === activeTabId) ?? project.deepDives[0];
 
   return (
-    <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md sm:p-8 dark:border-slate-800 dark:bg-slate-900/70">
+    <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-200 ease-out hover:border-sky-400/50 hover:shadow-lg hover:shadow-sky-500/5 sm:p-8 dark:border-slate-800 dark:bg-slate-900/70 dark:hover:border-sky-500/40">
       {/* Header row */}
       <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-200 pb-6 dark:border-slate-800">
         <div>
@@ -90,7 +90,7 @@ export function ProjectCaseStudy({
             {project.scaleBadges.map((item) => (
               <span
                 key={item}
-                className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-xs font-medium text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300"
+                className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-xs font-medium text-slate-700 transition-colors duration-150 hover:border-sky-400/50 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300"
               >
                 {item}
               </span>
@@ -232,7 +232,7 @@ export function ProjectCaseStudy({
           {project.techStack.map((tech) => (
             <span
               key={tech}
-              className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+              className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs text-slate-700 transition-colors duration-150 hover:border-sky-400/50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
             >
               {tech}
             </span>

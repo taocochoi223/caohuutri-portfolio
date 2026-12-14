@@ -9,6 +9,9 @@ import { SkillsSection } from './components/SkillsSection';
 import { JourneySection } from './components/JourneySection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
+import { BackToTop } from './components/BackToTop';
+
+const SECTION_IDS = ['projects', 'skills', 'journey', 'contact'] as const;
 
 export function App() {
   const [lang, setLang] = useState<Language>(() => {
@@ -21,6 +24,10 @@ export function App() {
     return saved === 'dark' ? 'dark' : 'light';
   });
 
+  const [scrollProgress, setScrollProgress] = useState(0);
+  const [showBackToTop, setShowBackToTop] = useState(false);
+  const [activeSection, setActiveSection] = useState<string>('');
+
   useEffect(() => {
     document.documentElement.classList.toggle('dark', theme === 'dark');
     window.localStorage.setItem('portfolio_theme', theme);
@@ -30,6 +37,45 @@ export function App() {
     document.documentElement.lang = lang;
     window.localStorage.setItem('portfolio_lang', lang);
   }, [lang]);
+
+  useEffect(() => {
+    function handleScroll() {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      setScrollProgress(progress);
+      setShowBackToTop(scrollTop > 400);
+    }
+
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    if (typeof IntersectionObserver === 'undefined') {
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visibleEntry = entries.find((entry) => entry.isIntersecting);
+        if (visibleEntry) {
+          setActiveSection(visibleEntry.target.id);
+        }
+      },
+      { rootMargin: '-35% 0px -50% 0px', threshold: 0.05 }
+    );
+
+    SECTION_IDS.forEach((id) => {
+      const element = document.getElementById(id);
+      if (element) {
+        observer.observe(element);
+      }
+    });
+
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 transition-colors dark:bg-slate-950 dark:text-slate-100">
@@ -44,6 +90,8 @@ export function App() {
         brandMark={profile.brandMark}
         lang={lang}
         theme={theme}
+        activeSection={activeSection}
+        scrollProgress={scrollProgress}
         onToggleLang={() => setLang((prev) => (prev === 'en' ? 'vi' : 'en'))}
         onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
       />
@@ -57,6 +105,7 @@ export function App() {
       </main>
 
       <Footer fullName={profile.fullName} lang={lang} />
+      <BackToTop lang={lang} visible={showBackToTop} />
     </div>
   );
 }

@@ -34,7 +34,7 @@ export function Hero({ profile, lang }: HeroProps) {
                 <img
                   src={profile.avatarUrl}
                   alt={profile.fullName}
-                  className="h-16 w-16 shrink-0 rounded-2xl object-cover object-top shadow-sm ring-2 ring-slate-200 sm:h-20 sm:w-20 dark:ring-slate-700"
+                  className="h-16 w-16 shrink-0 rounded-2xl object-cover object-top shadow-sm ring-2 ring-slate-200 transition-transform duration-200 hover:scale-105 sm:h-20 sm:w-20 dark:ring-slate-700"
                 />
               )}
               <div>
@@ -55,7 +55,7 @@ export function Hero({ profile, lang }: HeroProps) {
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 rounded-xl bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-sky-500 dark:bg-sky-500 dark:text-slate-950 dark:hover:bg-sky-400"
+                className="inline-flex items-center gap-2 rounded-xl bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-sky-500 hover:shadow-md hover:shadow-sky-500/20 dark:bg-sky-500 dark:text-slate-950 dark:hover:bg-sky-400"
               >
                 <span>{copy.primaryCta}</span>
                 <ArrowDownRight className="h-4 w-4" />
@@ -63,7 +63,7 @@ export function Hero({ profile, lang }: HeroProps) {
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-sky-500/60 hover:text-sky-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-sky-400/60 dark:hover:text-sky-400"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-500/60 hover:text-sky-600 hover:shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-sky-400/60 dark:hover:text-sky-400"
               >
                 <Mail className="h-4 w-4" />
                 <span>{copy.secondaryCta}</span>
@@ -73,7 +73,7 @@ export function Hero({ profile, lang }: HeroProps) {
                 href={profile.githubUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-slate-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-500"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-400 hover:shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-500"
               >
                 <Github className="h-4 w-4" />
                 <span>{copy.githubCta}</span>
@@ -83,7 +83,7 @@ export function Hero({ profile, lang }: HeroProps) {
                 <a
                   href={profile.cvUrl}
                   download
-                  className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition-colors hover:bg-emerald-500/20 dark:text-emerald-300"
+                  className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition-all duration-200 hover:-translate-y-0.5 hover:bg-emerald-500/20 dark:text-emerald-300"
                 >
                   <Download className="h-4 w-4" />
                   <span>{copy.downloadCv}</span>
@@ -93,7 +93,7 @@ export function Hero({ profile, lang }: HeroProps) {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="rounded-2xl border border-slate-200 bg-slate-900 p-5 text-slate-100 shadow-xl dark:border-slate-800 dark:bg-slate-900/90">
+            <div className="rounded-2xl border border-slate-200 bg-slate-900 p-5 text-slate-100 shadow-xl transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-500/40 hover:shadow-sky-500/10 dark:border-slate-800 dark:bg-slate-900/90">
               <div className="flex items-center justify-between border-b border-slate-800 pb-3">
                 <div className="flex items-center gap-2">
                   <span className="h-2.5 w-2.5 rounded-full bg-rose-500/80" />
@@ -131,10 +131,14 @@ export function Hero({ profile, lang }: HeroProps) {
                     <span className="text-slate-500">: </span>
                     <span className="text-amber-300">"{profile.terminalSnapshot.verifiedScale}"</span>
                   </div>
-                  <div>
+                  <div className="flex items-center">
                     <span className="text-sky-400">status</span>
-                    <span className="text-slate-500">: </span>
+                    <span className="text-slate-500">:&nbsp;</span>
                     <span className="text-emerald-400">"{profile.terminalSnapshot.status}"</span>
+                    <span
+                      aria-hidden="true"
+                      className="ml-1.5 inline-block h-3.5 w-1.5 animate-pulse bg-emerald-400"
+                    />
                   </div>
                 </div>
               </div>
@@ -150,9 +154,9 @@ export function Hero({ profile, lang }: HeroProps) {
             {profile.metrics.map((metric) => (
               <div
                 key={metric.id}
-                className="rounded-xl border border-slate-200/90 bg-white/90 p-4 shadow-sm backdrop-blur-sm dark:border-slate-800 dark:bg-slate-900/75"
+                className="card-interactive group rounded-xl border border-slate-200/90 bg-white/90 p-4 shadow-sm backdrop-blur-sm hover:-translate-y-1 dark:border-slate-800 dark:bg-slate-900/75"
               >
-                <div className="font-mono text-2xl font-bold text-sky-600 dark:text-sky-400">
+                <div className="font-mono text-2xl font-bold text-sky-600 transition-transform duration-200 group-hover:translate-x-0.5 dark:text-sky-400">
                   {metric.value}
                 </div>
                 <div className="mt-1 text-sm font-semibold text-slate-900 dark:text-white">

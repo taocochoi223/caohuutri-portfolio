@@ -68,7 +68,7 @@ export function ContactSection({ profile, lang }: ContactSectionProps) {
             </div>
 
             <div className="space-y-3 lg:col-span-5">
-              <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
+              <div className="card-interactive rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
                 <div className="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                   {copy.emailLabel}
                 </div>
@@ -78,7 +78,7 @@ export function ContactSection({ profile, lang }: ContactSectionProps) {
               </div>
 
               {profile.phone && (
-                <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
+                <div className="card-interactive flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950">
                   <div>
                     <div className="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       {copy.phoneZaloLabel}
@@ -110,7 +110,7 @@ export function ContactSection({ profile, lang }: ContactSectionProps) {
                 href={profile.githubUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 p-4 transition-colors hover:border-sky-500/50 dark:border-slate-800 dark:bg-slate-950 dark:hover:border-sky-400/50"
+                className="card-interactive flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950"
               >
                 <div className="flex items-center gap-3">
                   <Github className="h-5 w-5 text-slate-700 dark:text-slate-300" />
@@ -131,7 +131,7 @@ export function ContactSection({ profile, lang }: ContactSectionProps) {
                   href={profile.linkedinUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 p-4 transition-colors hover:border-sky-500/50 dark:border-slate-800 dark:bg-slate-950 dark:hover:border-sky-400/50"
+                  className="card-interactive flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950"
                 >
                   <div className="flex items-center gap-3">
                     <Linkedin className="h-5 w-5 text-sky-600 dark:text-sky-400" />
@@ -149,7 +149,7 @@ export function ContactSection({ profile, lang }: ContactSectionProps) {
               )}
 
               <div className="grid grid-cols-2 gap-3">
-                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-950">
+                <div className="card-interactive rounded-xl border border-slate-200 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-950">
                   <div className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400">
                     <MapPin className="h-3.5 w-3.5" />
                     <span>{copy.locationLabel}</span>
@@ -159,7 +159,7 @@ export function ContactSection({ profile, lang }: ContactSectionProps) {
                   </div>
                 </div>
 
-                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-950">
+                <div className="card-interactive rounded-xl border border-slate-200 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-950">
                   <div className="font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400">
                     {copy.availabilityLabel}
                   </div>

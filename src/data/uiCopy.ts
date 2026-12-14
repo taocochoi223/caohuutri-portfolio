@@ -69,6 +69,7 @@ export const uiCopy: Record<
     footer: {
       builtWith: string;
       rights: string;
+      backToTop: string;
     };
   }
 > = {
@@ -143,6 +144,7 @@ export const uiCopy: Record<
     footer: {
       builtWith: 'Built with React 18, TypeScript, Tailwind CSS & Vitest.',
       rights: 'All rights reserved.',
+      backToTop: 'Back to top',
     },
   },
   vi: {
@@ -216,6 +218,7 @@ export const uiCopy: Record<
     footer: {
       builtWith: 'Xây dựng với React 18, TypeScript, Tailwind CSS & Vitest.',
       rights: 'Bảo lưu mọi quyền.',
+      backToTop: 'Lên đầu trang',
     },
   },
 };
