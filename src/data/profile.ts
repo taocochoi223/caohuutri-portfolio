@@ -561,10 +561,10 @@ export const profile: ProfileData = {
         vi: 'FPT Software (TP.HCM) • Nhóm dự án HematologyLab',
       },
       description: {
-        en: 'Completed a 4-month enterprise OJT internship in the .NET training track. Contributed to the HematologyLab healthcare lab management system on the Frontend side, collaborating with .NET Backend teammates via GitLab workflows and API integration.',
-        vi: 'Hoàn thành kỳ thực tập doanh nghiệp 4 tháng thuộc chương trình đào tạo .NET. Tham gia phát triển hệ thống quản lý phòng xét nghiệm huyết học HematologyLab ở mảng Frontend, phối hợp tích hợp API với đội Backend .NET theo quy trình GitLab nhóm.',
+        en: 'Completed a 4-month enterprise OJT internship in the .NET track on the HematologyLab microservices platform (48 commits). Integrated Authentication & IAM APIs (JWT token attachment, email confirmation, role synchronization, RBAC Permission Dashboard) and built Admin Patient/Staff CRUD & role-assignment flows in React 18 + TypeScript + Axios.',
+        vi: 'Hoàn thành kỳ thực tập doanh nghiệp 4 tháng thuộc chương trình .NET trên nền tảng microservices HematologyLab (48 commits). Trực tiếp tích hợp API Authentication & IAM (gắn JWT token, xác nhận email, đồng bộ vai trò, Permission Dashboard) và xây dựng các luồng quản trị Bệnh nhân/Nhân sự (AdminPatientService, AdminStaffService) bằng React 18 + TypeScript + Axios.',
       },
-      tags: ['FPT Software OJT', 'HematologyLab', 'Frontend & API Integration', 'GitLab Workflow'],
+      tags: ['FPT Software OJT', 'React 18 & TypeScript', 'IAM & RBAC Integration', 'Axios & TanStack Query', 'GitLab CI/Flow'],
     },
     {
       id: 'fpt-edu',
