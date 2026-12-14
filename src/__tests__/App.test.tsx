@@ -24,6 +24,9 @@ describe('Cao Huu Tri Portfolio App', () => {
 
     expect(screen.getByText(/Software Development Lifecycle Specialization/i)).toBeInTheDocument();
     expect(
+      screen.getByText(/FPT Software \(TP\.HCM\) • Nhóm dự án HematologyLab/i)
+    ).toBeInTheDocument();
+    expect(
       screen.getByRole('link', { name: /Xác thực Software Development Lifecycle Specialization/i })
     ).toHaveAttribute(
       'href',

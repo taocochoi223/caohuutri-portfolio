@@ -550,6 +550,23 @@ export const profile: ProfileData = {
       tags: ['ASP.NET Core 8', 'PayOS', 'SignalR', 'Firebase FCM', 'Google OAuth'],
     },
     {
+      id: 'fsoft-ojt',
+      period: '09/2025 – 12/2025',
+      title: {
+        en: 'Software Developer Intern (OJT — .NET Track)',
+        vi: 'Thực tập sinh Phát triển Phần mềm (OJT — Chương trình .NET)',
+      },
+      organization: {
+        en: 'FPT Software (HCM) • HematologyLab Project Team',
+        vi: 'FPT Software (TP.HCM) • Nhóm dự án HematologyLab',
+      },
+      description: {
+        en: 'Completed a 4-month enterprise OJT internship in the .NET training track. Contributed to the HematologyLab healthcare lab management system on the Frontend side, collaborating with .NET Backend teammates via GitLab workflows and API integration.',
+        vi: 'Hoàn thành kỳ thực tập doanh nghiệp 4 tháng thuộc chương trình đào tạo .NET. Tham gia phát triển hệ thống quản lý phòng xét nghiệm huyết học HematologyLab ở mảng Frontend, phối hợp tích hợp API với đội Backend .NET theo quy trình GitLab nhóm.',
+      },
+      tags: ['FPT Software OJT', 'HematologyLab', 'Frontend & API Integration', 'GitLab Workflow'],
+    },
+    {
       id: 'fpt-edu',
       period: '2022 – 2026',
       title: {
