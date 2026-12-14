@@ -61,6 +61,15 @@ export interface MilestoneItem {
   tags: string[];
 }
 
+export interface CertificationItem {
+  id: string;
+  title: string;
+  issuer: string;
+  date: string;
+  focus: LocalizedText;
+  verifyUrl: string;
+}
+
 export interface ProfileData {
   brandMark: string;
   fullName: string;
@@ -99,4 +108,5 @@ export interface ProfileData {
   projects: ProjectCaseStudyData[];
   skills: SkillGroup[];
   milestones: MilestoneItem[];
+  certifications: CertificationItem[];
 }

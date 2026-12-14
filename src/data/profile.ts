@@ -564,4 +564,39 @@ export const profile: ProfileData = {
       tags: ['Software Engineering', 'Clean Code', 'Databases', 'Team Delivery'],
     },
   ],
+  certifications: [
+    {
+      id: 'sdlc-umn',
+      title: 'Software Development Lifecycle Specialization',
+      issuer: 'University of Minnesota',
+      date: '01/2025',
+      focus: {
+        en: 'Agile, Lean & Engineering Practices for Quality Software',
+        vi: 'Agile, Lean & Thực hành Kỹ thuật Đảm bảo Chất lượng Phần mềm',
+      },
+      verifyUrl: 'https://www.coursera.org/account/accomplishments/specialization/UTKVBTU0NE6S',
+    },
+    {
+      id: 'pm-uci',
+      title: 'Project Management Principles and Practices Specialization',
+      issuer: 'University of California, Irvine',
+      date: '01/2026',
+      focus: {
+        en: 'Project Planning, Scheduling & Risk Management',
+        vi: 'Lập kế hoạch, Quản lý Tiến độ & Rủi ro Dự án',
+      },
+      verifyUrl: 'https://www.coursera.org/account/accomplishments/specialization/2G33Q4YLW8F2',
+    },
+    {
+      id: 'ceet-certnexus',
+      title: 'Certified Ethical Emerging Technologist',
+      issuer: 'CertNexus',
+      date: '05/2026',
+      focus: {
+        en: 'Professional Certificate • Data-Driven & AI Risk Governance',
+        vi: 'Professional Certificate • Quản trị Rủi ro Dữ liệu & AI',
+      },
+      verifyUrl: 'https://www.coursera.org/account/accomplishments/professional-cert/FTRD32YJA6TC',
+    },
+  ],
 };

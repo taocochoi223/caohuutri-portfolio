@@ -1,4 +1,4 @@
-import { GraduationCap } from 'lucide-react';
+import { Award, ExternalLink, GraduationCap } from 'lucide-react';
 import { Language, ProfileData } from '../types/portfolio';
 import { uiCopy } from '../data/uiCopy';
 
@@ -23,7 +23,7 @@ export function JourneySection({ profile, lang }: JourneySectionProps) {
       </div>
 
       <div className="mt-10 grid gap-8 lg:grid-cols-12">
-        <div className="lg:col-span-5">
+        <div className="space-y-6 lg:col-span-5">
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/75">
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
@@ -60,6 +60,50 @@ export function JourneySection({ profile, lang }: JourneySectionProps) {
               ))}
             </ul>
           </div>
+
+          {profile.certifications.length > 0 && (
+            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/75">
+              <div className="flex items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-sky-500/30 bg-sky-500/10 text-sky-600 dark:text-sky-400">
+                  <Award className="h-5 w-5" />
+                </div>
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">
+                  {copy.certificationsTitle}
+                </h3>
+              </div>
+
+              <ul className="mt-5 space-y-4">
+                {profile.certifications.map((cert) => (
+                  <li
+                    key={cert.id}
+                    className="rounded-xl border border-slate-100 bg-slate-50/75 p-3.5 dark:border-slate-800 dark:bg-slate-950/60"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <h4 className="text-sm font-semibold leading-snug text-slate-900 dark:text-white">
+                        {cert.title}
+                      </h4>
+                      <a
+                        href={cert.verifyUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`${copy.verifyLabel} ${cert.title}`}
+                        className="inline-flex shrink-0 items-center gap-1 rounded-md border border-slate-200 bg-white px-2 py-1 font-mono text-[11px] font-medium text-sky-700 transition-colors hover:border-sky-500/60 hover:text-sky-600 dark:border-slate-800 dark:bg-slate-900 dark:text-sky-400 dark:hover:border-sky-400/60"
+                      >
+                        <span>{copy.verifyLabel}</span>
+                        <ExternalLink className="h-3 w-3" />
+                      </a>
+                    </div>
+                    <div className="mt-1 font-mono text-[11px] text-slate-500 dark:text-slate-400">
+                      {cert.issuer} • {cert.date}
+                    </div>
+                    <p className="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                      {cert.focus[lang]}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
 
         <div className="lg:col-span-7">

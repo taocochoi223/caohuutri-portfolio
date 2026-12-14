@@ -21,6 +21,14 @@ describe('Cao Huu Tri Portfolio App', () => {
 
     expect(screen.getByRole('heading', { level: 3, name: 'HR Connect' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { level: 3, name: 'V-Closet' })).toBeInTheDocument();
+
+    expect(screen.getByText(/Software Development Lifecycle Specialization/i)).toBeInTheDocument();
+    expect(
+      screen.getByRole('link', { name: /Xác thực Software Development Lifecycle Specialization/i })
+    ).toHaveAttribute(
+      'href',
+      'https://www.coursera.org/account/accomplishments/specialization/UTKVBTU0NE6S'
+    );
   });
 
   it('switches language between VI and EN and updates UI headings', async () => {

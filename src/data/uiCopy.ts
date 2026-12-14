@@ -48,6 +48,8 @@ export const uiCopy: Record<
       educationTitle: string;
       studentIdLabel: string;
       milestonesTitle: string;
+      certificationsTitle: string;
+      verifyLabel: string;
     };
     contact: {
       eyebrow: string;
@@ -116,6 +118,8 @@ export const uiCopy: Record<
       educationTitle: 'Education',
       studentIdLabel: 'Student ID',
       milestonesTitle: 'Delivery Timeline',
+      certificationsTitle: 'Selected Certifications',
+      verifyLabel: 'Verify',
     },
     contact: {
       eyebrow: 'GET IN TOUCH',
@@ -184,6 +188,8 @@ export const uiCopy: Record<
       educationTitle: 'Học vấn',
       studentIdLabel: 'Mã sinh viên',
       milestonesTitle: 'Hành trình Dự án',
+      certificationsTitle: 'Chứng chỉ Chọn lọc',
+      verifyLabel: 'Xác thực',
     },
     contact: {
       eyebrow: 'KẾT NỐI',
