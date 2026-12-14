@@ -20,12 +20,12 @@ export const profile: ProfileData = {
     vi: 'Sẵn sàng cho vị trí Backend .NET Developer',
   },
   heroSummary: {
-    en: 'Final-year Software Engineering student at FPT University and #1 contributor across two production-architected systems. I specialize in Backend engineering with .NET 8 Clean Architecture, CQRS, concurrency-safe PostgreSQL workflows, payment/cloud integrations, xUnit testing, and zero-downtime Docker CI/CD. I also have working familiarity with React & TypeScript to integrate APIs, debug real-time flows end-to-end, and support admin/portal UI delivery when needed.',
-    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Tôi chuyên sâu về Backend .NET 8 Clean Architecture, CQRS, xử lý đồng thời trên PostgreSQL, tích hợp thanh toán/cloud, kiểm thử xUnit và triển khai Docker CI/CD không gián đoạn. Bên cạnh đó, tôi có nền tảng làm việc với React & TypeScript ở mức tích hợp API, kiểm thử luồng realtime end-to-end và hỗ trợ dựng/chỉnh sửa giao diện quản trị khi team cần.',
+    en: 'Final-year Software Engineering student at FPT University, former FPT Software OJT Intern, and #1 contributor across two production-architected systems. I specialize in Backend engineering with .NET 8 Clean Architecture, CQRS, concurrency-safe PostgreSQL workflows, payment/cloud integrations, xUnit testing, and zero-downtime Docker CI/CD. I also have working familiarity with React & TypeScript to integrate APIs, debug real-time flows end-to-end, and support admin/portal UI delivery when needed.',
+    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT, từng thực tập OJT tại FPT Software và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Tôi chuyên sâu về Backend .NET 8 Clean Architecture, CQRS, xử lý đồng thời trên PostgreSQL, tích hợp thanh toán/cloud, kiểm thử xUnit và triển khai Docker CI/CD không gián đoạn. Bên cạnh đó, tôi có nền tảng làm việc với React & TypeScript ở mức tích hợp API, kiểm thử luồng realtime end-to-end và hỗ trợ dựng/chỉnh sửa giao diện quản trị khi team cần.',
   },
   location: {
-    en: 'Vietnam',
-    vi: 'Việt Nam',
+    en: 'Ho Chi Minh City, Vietnam',
+    vi: 'TP. Hồ Chí Minh, Việt Nam',
   },
   email: 'caohuutri.contact@gmail.com',
   phone: '0356702429',
@@ -52,10 +52,12 @@ export const profile: ProfileData = {
     highlights: {
       en: [
         'Top #1 code contributor in both EXE201 Startup (V-Closet) and SEP490 Capstone (HR Connect).',
+        'Completed a 4-month enterprise OJT internship at FPT Software (.NET Track — HematologyLab).',
         'Core focus on distributed-safe Backend engineering, automated testing, and containerized deployments.',
       ],
       vi: [
         'Thành viên có số lượng commit cao nhất (#1 contributor) ở cả Dự án Khởi nghiệp EXE201 (V-Closet) và Đồ án Tốt nghiệp SEP490 (HR Connect).',
+        'Hoàn thành kỳ thực tập doanh nghiệp OJT 4 tháng tại FPT Software (Chương trình .NET — HematologyLab).',
         'Tập trung chuyên sâu vào kiến trúc Backend an toàn đồng thời, kiểm thử tự động và vận hành container.',
       ],
     },
@@ -474,6 +476,7 @@ export const profile: ProfileData = {
         'AndroidPublisher v3',
         'JWT & Refresh Rotation',
         'SkiaSharp / PdfPig',
+        'AI Microservice Integration (X-Service-Token)',
       ],
     },
     {
@@ -509,6 +512,7 @@ export const profile: ProfileData = {
         'PR Quality Gates',
         'Architecture & ERD Docs',
         'Audit Trail Logging',
+        'AI-Assisted Engineering (Testing & Review)',
         'React / TypeScript (API Integration)',
         'TanStack Query & SignalR Client (Working Knowledge)',
       ],

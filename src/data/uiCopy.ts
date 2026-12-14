@@ -77,7 +77,7 @@ export const uiCopy: Record<
     nav: {
       projects: 'Case Studies',
       skills: 'Tech Stack',
-      journey: 'Education & Journey',
+      journey: 'Experience & Education',
       contact: 'Contact',
       switchToLang: 'Switch language to Vietnamese',
       switchThemeDark: 'Switch to dark theme',
@@ -115,11 +115,12 @@ export const uiCopy: Record<
     },
     journey: {
       eyebrow: 'BACKGROUND',
-      title: 'Education & Engineering Milestones',
-      subtitle: 'Academic foundation at FPT University paired with intensive team delivery in 2026.',
+      title: 'Experience, Education & Certifications',
+      subtitle:
+        'Software Engineering foundation at FPT University, enterprise OJT internship at FPT Software, and production-architected team projects (2025–2026).',
       educationTitle: 'Education',
       studentIdLabel: 'Student ID',
-      milestonesTitle: 'Delivery Timeline',
+      milestonesTitle: 'Experience & Delivery Timeline',
       certificationsTitle: 'Selected Certifications',
       verifyLabel: 'Verify',
     },
@@ -149,7 +150,7 @@ export const uiCopy: Record<
     nav: {
       projects: 'Dự án Tiêu biểu',
       skills: 'Công nghệ',
-      journey: 'Học vấn & Hành trình',
+      journey: 'Kinh nghiệm & Học vấn',
       contact: 'Liên hệ',
       switchToLang: 'Chuyển sang tiếng Anh',
       switchThemeDark: 'Chuyển sang giao diện tối',
@@ -187,11 +188,12 @@ export const uiCopy: Record<
     },
     journey: {
       eyebrow: 'NỀN TẢNG',
-      title: 'Học vấn & Cột mốc Kỹ thuật',
-      subtitle: 'Nền tảng Kỹ thuật Phần mềm tại Đại học FPT kết hợp thực chiến triển khai dự án nhóm năm 2026.',
+      title: 'Kinh nghiệm, Học vấn & Chứng chỉ',
+      subtitle:
+        'Nền tảng Kỹ thuật Phần mềm tại Đại học FPT, thực tập doanh nghiệp tại FPT Software và các dự án nhóm chuẩn production (2025–2026).',
       educationTitle: 'Học vấn',
       studentIdLabel: 'Mã sinh viên',
-      milestonesTitle: 'Hành trình Dự án',
+      milestonesTitle: 'Kinh nghiệm & Cột mốc Dự án',
       certificationsTitle: 'Chứng chỉ Chọn lọc',
       verifyLabel: 'Xác thực',
     },
@@ -213,7 +215,7 @@ export const uiCopy: Record<
     },
     footer: {
       builtWith: 'Xây dựng với React 18, TypeScript, Tailwind CSS & Vitest.',
-      rights: 'Bản quyền thuộc về Cao Hữu Trí.',
+      rights: 'Bảo lưu mọi quyền.',
     },
   },
 };
