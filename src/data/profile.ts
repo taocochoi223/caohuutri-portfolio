@@ -1,0 +1,551 @@
+import { ProfileData } from '../types/portfolio';
+
+/**
+ * Centralized portfolio profile data for Cao Hữu Trí.
+ * Edit contact links (linkedinUrl, cvUrl, liveUrl) at the top of this object when ready.
+ */
+export const profile: ProfileData = {
+  brandMark: 'CHT.',
+  fullName: 'Cao Hữu Trí',
+  displayName: {
+    en: 'Cao Huu Tri',
+    vi: 'Cao Hữu Trí',
+  },
+  headlineRole: {
+    en: 'Backend-Focused Full-Stack Developer (.NET 8 & React)',
+    vi: 'Lập trình viên Full-Stack chuyên sâu Backend (.NET 8 & React)',
+  },
+  availabilityBadge: {
+    en: 'Open to Backend .NET & Full-Stack Roles',
+    vi: 'Sẵn sàng cho vị trí Backend .NET & Full-Stack',
+  },
+  heroSummary: {
+    en: 'Final-year Software Engineering student at FPT University and #1 contributor across two production-architected platforms. I design Clean Architecture .NET 8 backends, concurrency-safe PostgreSQL workflows, modern React + TypeScript interfaces, and zero-downtime Docker CI/CD pipelines.',
+    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Thế mạnh của tôi là Backend .NET 8 Clean Architecture, xử lý đồng thời trên PostgreSQL, giao diện React + TypeScript và triển khai Docker CI/CD không gián đoạn.',
+  },
+  location: {
+    en: 'Vietnam',
+    vi: 'Việt Nam',
+  },
+  email: 'caohuutritl1234@gmail.com',
+  githubUrl: 'https://github.com/taocochoi223',
+  githubHandle: '@taocochoi223',
+  // Set your LinkedIn URL here when available (e.g. 'https://www.linkedin.com/in/caohuutri')
+  linkedinUrl: '',
+  // Place your CV file at public/cv.pdf and set cvUrl: '/cv.pdf' to show the Download CV button.
+  cvUrl: '',
+  education: {
+    school: {
+      en: 'FPT University',
+      vi: 'Đại học FPT',
+    },
+    degree: {
+      en: 'B.S. in Software Engineering',
+      vi: 'Kỹ sư Kỹ thuật Phần mềm (Software Engineering)',
+    },
+    studentId: 'SE184047',
+    period: '2022 – 2026',
+    highlights: {
+      en: [
+        'Top #1 code contributor in both EXE201 Startup (V-Closet) and SEP490 Capstone (HR Connect).',
+        'Core focus on distributed-safe Backend engineering, automated testing, and containerized deployments.',
+      ],
+      vi: [
+        'Thành viên có số lượng commit cao nhất (#1 contributor) ở cả Dự án Khởi nghiệp EXE201 (V-Closet) và Đồ án Tốt nghiệp SEP490 (HR Connect).',
+        'Tập trung chuyên sâu vào kiến trúc Backend an toàn đồng thời, kiểm thử tự động và vận hành container.',
+      ],
+    },
+  },
+  terminalSnapshot: {
+    command: 'whoami --engineering-profile',
+    focus: '.NET 8 Minimal API • Clean Architecture • CQRS',
+    architecture: 'PostgreSQL 16 • Advisory Locks • SignalR • R2',
+    primaryStack: 'React 18 • TypeScript • TanStack Query • Tailwind',
+    verifiedScale: '880+ commits | 1,821 BE tests | Blue/Green CD',
+    status: 'READY_FOR_PRODUCTION_TEAMS',
+  },
+  metrics: [
+    {
+      id: 'commits',
+      value: '880+',
+      label: {
+        en: 'Git Commits',
+        vi: 'Git Commits',
+      },
+      detail: {
+        en: '#1 contributor across HR Connect (725) & V-Closet (157)',
+        vi: '#1 contributor tại HR Connect (725) & V-Closet (157)',
+      },
+    },
+    {
+      id: 'tests',
+      value: '1,821',
+      label: {
+        en: 'BE Unit & Integration Tests',
+        vi: 'Unit & Integration Tests (BE)',
+      },
+      detail: {
+        en: 'Paired with 128 Frontend test files in HR Connect',
+        vi: 'Kết hợp cùng 128 file test Frontend trong HR Connect',
+      },
+    },
+    {
+      id: 'domain',
+      value: '73 / 12',
+      label: {
+        en: 'Entities & Background Workers',
+        vi: 'Entities & Background Workers',
+      },
+      detail: {
+        en: '45 Minimal API endpoint groups & 88 dynamic RBAC permissions',
+        vi: '45 nhóm Minimal API endpoints & 88 quyền RBAC động',
+      },
+    },
+    {
+      id: 'deploy',
+      value: 'Zero-Downtime',
+      label: {
+        en: 'Blue/Green CI/CD',
+        vi: 'Triển khai Blue/Green CI/CD',
+      },
+      detail: {
+        en: 'Docker Compose + Caddy upstream switch & auto-rollback',
+        vi: 'Docker Compose + Caddy chuyển luồng & tự động rollback',
+      },
+    },
+  ],
+  projects: [
+    {
+      id: 'hr-connect',
+      name: 'HR Connect',
+      subtitle: {
+        en: 'AI-Powered Recruitment & Affiliate Headhunting Platform (B2B2C)',
+        vi: 'Nền tảng Tuyển dụng Đa mô hình & Mạng lưới Cộng tác viên Headhunt AI (B2B2C)',
+      },
+      badge: {
+        en: 'Capstone Project — SEP490',
+        vi: 'Đồ án Tốt nghiệp — SEP490',
+      },
+      period: '09/2026 – 12/2026',
+      role: {
+        en: 'Core Backend Developer, System Architect, DevOps & Full-Stack Contributor',
+        vi: 'Core Backend Developer, Kiến trúc Hệ thống, DevOps & Full-Stack',
+      },
+      teamContext: {
+        en: 'Team of 5 • FPT University',
+        vi: 'Nhóm 5 thành viên • Đại học FPT',
+      },
+      contributionStat: {
+        en: '725 commits (#1 contributor)',
+        vi: '725 commits (#1 contributor)',
+      },
+      repoUrl: 'https://github.com/hoangqui794/hr-connect',
+      repoNote: {
+        en: 'Team Capstone Repository',
+        vi: 'Repository Đồ án nhóm',
+      },
+      summary: {
+        en: 'End-to-end B2B2C recruitment platform supporting 5 user roles across 3 business models (Contingency Headhunt, CV Sourcing, and Direct Application) with AI CV-JD scoring, VNPay billing, 30-day warranty tracking, and independent placement reconciliation.',
+        vi: 'Nền tảng tuyển dụng B2B2C khép kín phục vụ 5 vai trò người dùng qua 3 mô hình dịch vụ (Tuyển dụng trọn gói, Cung cấp CV đạt chuẩn, Ứng tuyển trực tiếp) tích hợp AI chấm điểm CV-JD, thanh toán VNPay, bảo hành 30 ngày và đối soát nhận việc độc lập.',
+      },
+      scaleBadges: [
+        '73 Entities',
+        '45 Endpoint Groups',
+        '88 RBAC Permissions',
+        '12 Background Workers',
+        '1,821 BE Tests',
+        '128 FE Test Files',
+      ],
+      techStack: [
+        '.NET 8 Minimal API',
+        'Clean Architecture',
+        'CQRS (MediatR)',
+        'FluentValidation',
+        'PostgreSQL 16',
+        'EF Core 8',
+        'SignalR',
+        'Cloudflare R2',
+        'VNPay',
+        'Resend',
+        'React 18',
+        'TypeScript',
+        'Ant Design 5',
+        'TanStack Query',
+        'Docker',
+        'Caddy',
+        'GitHub Actions',
+      ],
+      diagramTitle: {
+        en: 'Production Architecture & Blue/Green Topology',
+        vi: 'Kiến trúc Production & Hạ tầng Blue/Green',
+      },
+      diagramCaption: {
+        en: 'Verified architecture across HRConnect (.NET 8), HRConnect-FE (React 18), ai-service-v2 (FastAPI), and Caddy edge routing.',
+        vi: 'Kiến trúc thực tế kết nối HRConnect (.NET 8), HRConnect-FE (React 18), ai-service-v2 (FastAPI) và Caddy Reverse Proxy.',
+      },
+      deepDives: [
+        {
+          id: 'arch-cqrs',
+          label: {
+            en: 'Architecture & CQRS',
+            vi: 'Kiến trúc & CQRS',
+          },
+          summary: {
+            en: 'Established the foundational 4-layer Clean Architecture and Vertical Slice CQRS structure for a high-complexity domain.',
+            vi: 'Khởi tạo kiến trúc Clean Architecture 4 tầng kết hợp Vertical Slice CQRS làm nền tảng cho nghiệp vụ tuyển dụng phức tạp.',
+          },
+          highlights: {
+            en: [
+              'Bootstrapped HRConnect.Domain, Application, Infrastructure, and Presentation using .NET 8 Minimal APIs, MediatR 14.2, and FluentValidation.',
+              'Modeled 73 PostgreSQL domain entities, 45 /api/v1/* endpoint groups, and a dynamic 88-permission RBAC matrix enforced via PermissionAuthorization.',
+              'Centralized 43 runtime commercial parameters & AI weights in BusinessSettings backed by PostgreSQL without hardcoding rules in handlers.',
+            ],
+            vi: [
+              'Thiết kế khung Clean Architecture 4 tầng (Domain, Application, Infrastructure, Presentation) với .NET 8 Minimal APIs, MediatR 14.2 và FluentValidation.',
+              'Xây dựng 73 domain entities trên PostgreSQL, 45 nhóm endpoint /api/v1/* và ma trận phân quyền động 88 permissions qua PermissionAuthorization.',
+              'Chuẩn hóa 43 tham số thương mại & trọng số AI động trong BusinessSettings lưu PostgreSQL, loại bỏ hardcode trong handler.',
+            ],
+          },
+          techFocus: ['.NET 8 Minimal API', 'MediatR CQRS', 'FluentValidation', 'EF Core 8', 'Dynamic RBAC'],
+        },
+        {
+          id: 'dedup-concurrency',
+          label: {
+            en: '2-Layer Dedup & Concurrency',
+            vi: 'Chống trùng 2 lớp & Concurrency',
+          },
+          summary: {
+            en: 'Prevented attribution conflicts, duplicate submissions, and double-click race conditions under concurrent affiliate traffic.',
+            vi: 'Ngăn chặn xung đột ghi nhận nguồn Affiliate, nộp trùng hồ sơ và race condition khi nhiều thao tác diễn ra đồng thời.',
+          },
+          highlights: {
+            en: [
+              'Layer 1 (Synchronous): Normalized Email/Phone matching serialized with PostgreSQL pg_advisory_xact_lock to block duplicate submissions with 409 Conflict.',
+              'Layer 2 (Cross-Profile): Combined binary CV SHA-256 fingerprinting and HMAC-SHA256 normalized name hashes to flag high-risk duplicate cases.',
+              'Built the 50/50 split-screen Admin duplicate comparison workbench in React + TypeScript with SignalR real-time cache invalidation and optimistic ConcurrencyToken checks.',
+            ],
+            vi: [
+              'Lớp 1 (Đồng bộ): Chuẩn hóa Email/SĐT và tuần tự hóa giao dịch bằng PostgreSQL pg_advisory_xact_lock, chặn trùng tức thời với mã 409 Conflict.',
+              'Lớp 2 (Liên hồ sơ): Kết hợp dấu vân tay nhị phân PDF (SHA-256) và mã băm họ tên chuẩn hóa HMAC-SHA256 để phát hiện ca nghi trùng.',
+              'Phát triển màn hình Admin đối soát & hợp nhất hồ sơ trùng chia đôi 50/50 trên React + TypeScript, đồng bộ cache realtime qua SignalR và ConcurrencyToken.',
+            ],
+          },
+          techFocus: ['pg_advisory_xact_lock', 'SHA-256 & HMAC', 'FOR UPDATE', 'SignalR', 'React Query'],
+        },
+        {
+          id: 'auth-storage',
+          label: {
+            en: 'Auth, Privacy & R2 Storage',
+            vi: 'Auth, Bảo mật & Lưu trữ R2',
+          },
+          summary: {
+            en: 'Secured multi-role authentication, PII-safe candidate consent flows, and durable Cloudflare R2 document storage.',
+            vi: 'Đảm bảo bảo mật xác thực đa vai trò, quy trình Candidate Consent an toàn PII và lưu trữ CV trên Cloudflare R2.',
+          },
+          highlights: {
+            en: [
+              'Implemented 3-role registration with Email OTP (Resend), JWT + HttpOnly Refresh Token rotation, logout-all-devices, and proxy-aware Rate Limiting (CF-Connecting-IP).',
+              'Built 48-hour Candidate Consent flow storing only SHA-256 token hashes in DB and passing tokens via URL fragments with Referrer-Policy: no-referrer.',
+              'Integrated Cloudflare R2 (AWSSDK.S3) with short-lived Presigned URLs and transaction-safe file preservation when database deletes fail.',
+            ],
+            vi: [
+              'Xây dựng 3 luồng đăng ký kèm Email OTP (Resend), JWT + HttpOnly Refresh Token Rotation, đăng xuất toàn thiết bị và Rate Limiting chuẩn proxy (CF-Connecting-IP).',
+              'Thiết kế luồng Candidate Consent 48 giờ: chỉ lưu hash SHA-256 token trong DB và truyền token qua URL fragment kèm Referrer-Policy: no-referrer.',
+              'Tích hợp Cloudflare R2 (AWSSDK.S3) cấp Presigned URL ngắn hạn và bảo toàn file an toàn khi giao dịch database rollback.',
+            ],
+          },
+          techFocus: ['JWT + Refresh Rotation', 'Cloudflare R2', 'SHA-256 Consent', 'Resend API', 'Rate Limiter'],
+        },
+        {
+          id: 'testing-cicd',
+          label: {
+            en: 'Testing & Blue/Green CI/CD',
+            vi: 'Kiểm thử & Blue/Green CI/CD',
+          },
+          summary: {
+            en: 'Automated quality gates across backend, frontend, and Python AI service with zero-downtime production rollouts.',
+            vi: 'Tự động hóa kiểm định chất lượng toàn stack và triển khai production không gián đoạn với cơ chế tự rollback.',
+          },
+          highlights: {
+            en: [
+              'Contributed to a comprehensive test suite covering 1,821 Backend xUnit tests, 128 Frontend Vitest files, and live R2/PostgreSQL integration checks.',
+              'Configured GitHub Actions CI workflows running build, lint, typecheck, coverage, and security audits before merges to dev and main.',
+              'Set up Blue/Green Zero-Downtime Deployment with Docker Compose and Caddy upstream switching, gated by /health/live and /health/ready auto-rollback.',
+            ],
+            vi: [
+              'Đóng góp lớn vào bộ test gồm 1,821 Backend xUnit tests, 128 file test Frontend Vitest và integration test kết nối R2/PostgreSQL.',
+              'Thiết lập GitHub Actions CI chạy build, lint, typecheck, coverage và security audit trước khi merge vào dev và main.',
+              'Triển khai Blue/Green Zero-Downtime bằng Docker Compose + Caddy chuyển luồng upstream, kiểm tra /health/live & /health/ready kèm tự động rollback.',
+            ],
+          },
+          techFocus: ['xUnit (1,821)', 'Vitest (128)', 'GitHub Actions', 'Docker Compose', 'Caddy Blue/Green'],
+        },
+      ],
+    },
+    {
+      id: 'v-closet',
+      name: 'V-Closet',
+      subtitle: {
+        en: 'Smart Wardrobe Management & AI Fashion Assistant Platform',
+        vi: 'Hệ thống Quản lý Tủ đồ Thông minh & Trợ lý Thời trang AI',
+      },
+      badge: {
+        en: 'Startup Project — EXE201',
+        vi: 'Dự án Khởi nghiệp — EXE201',
+      },
+      period: '05/2026 – 06/2026',
+      role: {
+        en: 'Lead Backend Developer & Web Contributor',
+        vi: 'Lead Backend Developer & Web Contributor',
+      },
+      teamContext: {
+        en: 'Cross-Platform Startup Team (API, Web, Mobile)',
+        vi: 'Nhóm Khởi nghiệp Đa nền tảng (API, Web, Mobile)',
+      },
+      contributionStat: {
+        en: '157 backend commits (#1 contributor)',
+        vi: '157 backend commits (#1 contributor)',
+      },
+      repoUrl: 'https://github.com/taocochoi223/V-ClosetProject',
+      repoNote: {
+        en: 'Personal GitHub Repository',
+        vi: 'Repository trên GitHub cá nhân',
+      },
+      summary: {
+        en: 'Monetized consumer fashion platform built on ASP.NET Core 8 Clean Architecture and PostgreSQL Native Enums, powering mobile and web clients with PayOS billing, multi-channel notifications, OAuth, and admin analytics.',
+        vi: 'Nền tảng thời trang hướng người dùng xây dựng trên ASP.NET Core 8 Clean Architecture và PostgreSQL Native Enums, phục vụ Web & Mobile với cổng thanh toán PayOS, thông báo đa kênh, Google OAuth và hệ thống phân tích quản trị.',
+      },
+      scaleBadges: [
+        'Clean Architecture',
+        'PostgreSQL Native Enums',
+        'PayOS + Webhook',
+        'SignalR + FCM + Resend',
+        'Google Play API',
+      ],
+      techStack: [
+        'ASP.NET Core 8 Web API',
+        'Clean Architecture',
+        'PostgreSQL 16',
+        'EF Core 8',
+        'PayOS',
+        'SignalR',
+        'Firebase FCM',
+        'Google OAuth',
+        'AndroidPublisher API',
+        'AWS S3',
+        'Resend',
+        'Docker Compose',
+        'Nginx',
+        'GitHub Actions',
+      ],
+      diagramTitle: {
+        en: 'Backend Service & Integration Architecture',
+        vi: 'Kiến trúc Backend & Tích hợp Đa kênh',
+      },
+      diagramCaption: {
+        en: 'ASP.NET Core 8 Clean Architecture API serving Web & Mobile clients with PayOS billing, Firebase FCM, SignalR, and S3 storage.',
+        vi: 'API ASP.NET Core 8 Clean Architecture phục vụ Web & Mobile với PayOS, Firebase FCM, SignalR và lưu trữ AWS S3.',
+      },
+      deepDives: [
+        {
+          id: 'payments-subs',
+          label: {
+            en: 'Payments & Subscriptions',
+            vi: 'Thanh toán & Gói Premium',
+          },
+          summary: {
+            en: 'Designed dual payment pipelines (automated PayOS + manual bank transfer) supporting subscription monetization and promo campaigns.',
+            vi: 'Thiết kế song song 2 luồng thanh toán (PayOS tự động & chuyển khoản duyệt tay) cho mô hình gói Premium và mã giảm giá.',
+          },
+          highlights: {
+            en: [
+              'Integrated PayOS Payment Gateway with automated checkout creation and webhook verification for real-time subscription activation.',
+              'Built ManualPaymentService for bank transfer submissions with admin notification alerts and approval/rejection workflows.',
+              'Implemented AdminSubscriptionService and CouponService covering plan management, discount validation, and subscription revocation.',
+            ],
+            vi: [
+              'Tích hợp cổng thanh toán PayOS kèm xử lý Webhook xác thực giao dịch và kích hoạt gói Premium tự động.',
+              'Xây dựng ManualPaymentService cho phép người dùng gửi minh chứng chuyển khoản và Admin duyệt/từ chối kèm thông báo.',
+              'Phát triển AdminSubscriptionService và CouponService quản lý gói cước, kiểm tra mã giảm giá và thu hồi gói.',
+            ],
+          },
+          techFocus: ['PayOS SDK & Webhook', 'Manual Bank Transfer', 'Subscription Lifecycle', 'Coupon Engine'],
+        },
+        {
+          id: 'notifications',
+          label: {
+            en: 'Multi-Channel Notifications',
+            vi: 'Thông báo Đa kênh',
+          },
+          summary: {
+            en: 'Unified real-time web alerts, mobile push notifications, and transactional emails behind a single application service.',
+            vi: 'Hợp nhất thông báo web realtime, push mobile và email giao dịch thông qua một tầng dịch vụ tập trung.',
+          },
+          highlights: {
+            en: [
+              'Engineered NotificationService combining SignalR real-time hubs for web updates with FirebaseAdmin (FCM) push delivery for mobile devices.',
+              'Integrated ResendEmailService with clean HTML templates for OTP verification, payment approvals, and admin broadcast announcements.',
+              'Supported user-targeted and role-targeted notification routing across customer and admin portals.',
+            ],
+            vi: [
+              'Xây dựng NotificationService kết hợp SignalR Hub (realtime trên Web) và FirebaseAdmin FCM (push notification trên Mobile).',
+              'Tích hợp ResendEmailService với template HTML chuẩn cho email OTP, xác nhận thanh toán và thông báo hàng loạt.',
+              'Hỗ trợ định tuyến thông báo theo từng người dùng cụ thể hoặc theo nhóm vai trò quản trị.',
+            ],
+          },
+          techFocus: ['SignalR', 'Firebase Admin (FCM)', 'Resend Email', 'Broadcast Templates'],
+        },
+        {
+          id: 'auth-analytics',
+          label: {
+            en: 'Auth & Admin Analytics',
+            vi: 'Xác thực & Quản trị Analytics',
+          },
+          summary: {
+            en: 'Delivered secure multi-provider authentication, social user features, and operational dashboards for startup founders.',
+            vi: 'Hoàn thiện xác thực đa phương thức, tính năng mạng xã hội người dùng và dashboard vận hành cho đội ngũ sáng lập.',
+          },
+          highlights: {
+            en: [
+              'Implemented AuthService supporting JWT authentication, Google OAuth sign-in, OTP verification, and Terms of Service agreement tracking.',
+              'Built AdminDashboardService delivering revenue charts, active subscription metrics, role breakdowns, and actionable system alerts.',
+              'Integrated Google Play AndroidPublisher v3 API via GooglePlayReviewService to pull mobile app reviews directly into the admin console.',
+            ],
+            vi: [
+              'Triển khai AuthService hỗ trợ JWT, đăng nhập Google OAuth, xác thực OTP và lưu dấu chấp thuận điều khoản dịch vụ.',
+              'Phát triển AdminDashboardService cung cấp biểu đồ doanh thu, chỉ số gói cước, thống kê người dùng và cảnh báo hệ thống.',
+              'Tích hợp Google Play AndroidPublisher v3 API qua GooglePlayReviewService để đồng bộ đánh giá ứng dụng về trang Admin.',
+            ],
+          },
+          techFocus: ['Google OAuth', 'JWT & OTP', 'AdminDashboardService', 'Google Play API', 'PostgreSQL Enums'],
+        },
+      ],
+    },
+  ],
+  skills: [
+    {
+      id: 'backend',
+      title: {
+        en: 'Backend & Architecture',
+        vi: 'Backend & Kiến trúc Hệ thống',
+      },
+      description: {
+        en: 'Designing maintainable, testable .NET APIs separated cleanly from infrastructure concerns.',
+        vi: 'Thiết kế API .NET dễ bảo trì, dễ test, tách biệt rõ ràng giữa nghiệp vụ và hạ tầng.',
+      },
+      coreItems: ['.NET 8 Minimal API', 'ASP.NET Core Web API', 'Clean Architecture', 'CQRS (MediatR)', 'C#'],
+      supportingItems: ['FluentValidation', 'SignalR', 'Hosted Background Workers', 'Dynamic RBAC', 'RESTful Design'],
+    },
+    {
+      id: 'database',
+      title: {
+        en: 'Database & Concurrency',
+        vi: 'Cơ sở dữ liệu & Xử lý Đồng thời',
+      },
+      description: {
+        en: 'Protecting financial and identity state transitions against race conditions.',
+        vi: 'Bảo vệ tính toàn vẹn dữ liệu tài chính và định danh trước các lỗi tranh chấp đồng thời.',
+      },
+      coreItems: ['PostgreSQL 16', 'Entity Framework Core 8', 'Npgsql'],
+      supportingItems: [
+        'pg_advisory_xact_lock',
+        'Row Locks (FOR UPDATE)',
+        'Optimistic ConcurrencyToken',
+        'PostgreSQL Native Enums',
+        'Migrations & Seeding',
+      ],
+    },
+    {
+      id: 'frontend',
+      title: {
+        en: 'Frontend Engineering',
+        vi: 'Phát triển Giao diện Frontend',
+      },
+      description: {
+        en: 'Building type-safe, responsive consoles synchronized with real-time backend events.',
+        vi: 'Xây dựng giao diện quản trị chặt chẽ kiểu dữ liệu, đồng bộ dữ liệu thời gian thực.',
+      },
+      coreItems: ['React 18', 'TypeScript', 'Tailwind CSS', 'Vite'],
+      supportingItems: ['TanStack React Query v5', 'Ant Design 5', 'Zustand', 'SignalR Client'],
+    },
+    {
+      id: 'devops-cloud',
+      title: {
+        en: 'Cloud, DevOps & Integrations',
+        vi: 'Cloud, DevOps & Tích hợp Dịch vụ',
+      },
+      description: {
+        en: 'Shipping containerized services with automated quality gates and payment/storage integrations.',
+        vi: 'Đóng gói container, tự động hóa kiểm thử/triển khai và tích hợp thanh toán, lưu trữ đám mây.',
+      },
+      coreItems: ['Docker & Compose', 'GitHub Actions CI/CD', 'Cloudflare R2 / AWS S3', 'VNPay & PayOS'],
+      supportingItems: ['Caddy & Nginx', 'Blue/Green Deployment', 'Firebase FCM', 'Resend Email', 'Google OAuth'],
+    },
+    {
+      id: 'testing',
+      title: {
+        en: 'Testing & Engineering Discipline',
+        vi: 'Kiểm thử & Quy trình Kỹ thuật',
+      },
+      description: {
+        en: 'Treating automated tests, security checks, and architecture documentation as first-class deliverables.',
+        vi: 'Coi trọng kiểm thử tự động, kiểm soát bảo mật và tài liệu kiến trúc ngay trong quy trình code.',
+      },
+      coreItems: ['xUnit Unit & Integration Tests', 'Vitest & Testing Library', 'Git-Flow'],
+      supportingItems: ['Playwright E2E', 'PR Quality Gates', 'Architecture & ERD Docs', 'Audit Trail Logging'],
+    },
+  ],
+  milestones: [
+    {
+      id: 'sep490',
+      period: '09/2026 – 12/2026',
+      title: {
+        en: 'HR Connect — Capstone Project (SEP490)',
+        vi: 'HR Connect — Đồ án Tốt nghiệp (SEP490)',
+      },
+      organization: {
+        en: 'FPT University • 5-Member Engineering Team',
+        vi: 'Đại học FPT • Nhóm 5 thành viên',
+      },
+      description: {
+        en: 'Led backend Clean Architecture & CQRS setup, authentication & Cloudflare R2 storage, 2-layer candidate deduplication with PostgreSQL advisory locks, admin duplicate review UI, and Blue/Green CI/CD automation (725 commits).',
+        vi: 'Chủ trì thiết kế kiến trúc Clean Architecture & CQRS, xác thực & lưu trữ Cloudflare R2, chống trùng hồ sơ 2 lớp với advisory lock PostgreSQL, giao diện Admin đối soát và triển khai Blue/Green CI/CD (725 commits).',
+      },
+      tags: ['.NET 8', 'CQRS', 'PostgreSQL', 'React 18', 'Blue/Green CD'],
+    },
+    {
+      id: 'exe201',
+      period: '05/2026 – 06/2026',
+      title: {
+        en: 'V-Closet — Startup Project (EXE201)',
+        vi: 'V-Closet — Dự án Khởi nghiệp (EXE201)',
+      },
+      organization: {
+        en: 'FPT University • Startup Product Team',
+        vi: 'Đại học FPT • Nhóm Khởi nghiệp',
+      },
+      description: {
+        en: 'Acted as Lead Backend Developer (#1 contributor with 157 commits) implementing PayOS webhooks, manual bank transfer workflows, subscriptions, multi-channel notifications (SignalR + FCM + Resend), and Admin Dashboard analytics.',
+        vi: 'Đảm nhiệm Lead Backend Developer (#1 contributor với 157 commits): tích hợp PayOS webhook, duyệt chuyển khoản thủ công, gói Premium, thông báo đa kênh (SignalR + FCM + Resend) và Admin Dashboard.',
+      },
+      tags: ['ASP.NET Core 8', 'PayOS', 'SignalR', 'Firebase FCM', 'Google OAuth'],
+    },
+    {
+      id: 'fpt-edu',
+      period: '2022 – 2026',
+      title: {
+        en: 'B.S. in Software Engineering (SE184047)',
+        vi: 'Kỹ sư Kỹ thuật Phần mềm (SE184047)',
+      },
+      organization: {
+        en: 'FPT University',
+        vi: 'Đại học FPT',
+      },
+      description: {
+        en: 'Completed core software engineering curriculum covering OOP, Data Structures & Algorithms, Database Systems, Web Architecture, Software Testing, and real-world team capstone delivery.',
+        vi: 'Hoàn thành chương trình Kỹ thuật Phần mềm: OOP, Cấu trúc dữ liệu & Giải thuật, Hệ quản trị CSDL, Kiến trúc Web, Kiểm thử phần mềm và triển khai dự án nhóm thực tế.',
+      },
+      tags: ['Software Engineering', 'Clean Code', 'Databases', 'Team Delivery'],
+    },
+  ],
+};
