@@ -273,13 +273,13 @@ export const profile: ProfileData = {
           highlights: {
             en: [
               'Contributed heavily to the 1,821 Backend xUnit unit and integration test suite, including live Cloudflare R2 and PostgreSQL connectivity checks.',
-              'Configured GitHub Actions CI workflows running dotnet build, test coverage, and security audits before merges to dev and main.',
-              'Set up Blue/Green Zero-Downtime Deployment with Docker Compose and Caddy upstream switching, gated by /health/live and /health/ready auto-rollback.',
+              'Configured GitHub Actions CI workflows running dotnet build, test coverage, and Trivy security scanning (High/Critical gates) before merges to dev and main.',
+              'Provisioned the Linux Cloud Server and set up Blue/Green Zero-Downtime Deployment with Docker Compose, Caddy upstream switching, /health/live & /health/ready auto-rollback, and automated Docker disk auto-prune (>= 75%).',
             ],
             vi: [
               'Đóng góp lớn vào bộ 1,821 Backend xUnit unit & integration tests, bao gồm các bài kiểm thử kết nối thực tế tới Cloudflare R2 và PostgreSQL.',
-              'Thiết lập GitHub Actions CI chạy dotnet build, kiểm thử, coverage và security audit trước khi merge vào dev và main.',
-              'Triển khai Blue/Green Zero-Downtime bằng Docker Compose + Caddy chuyển luồng upstream, kiểm tra /health/live & /health/ready kèm tự động rollback.',
+              'Thiết lập GitHub Actions CI chạy dotnet build, kiểm thử, coverage và quét bảo mật Trivy (chặn lỗ hổng High/Critical) trước khi merge vào dev và main.',
+              'Tự cấu hình Linux Cloud Server và triển khai Blue/Green Zero-Downtime bằng Docker Compose + Caddy chuyển luồng upstream, kiểm tra /health/live & /health/ready kèm tự rollback và auto-prune dung lượng Docker (>= 75%).',
             ],
           },
           techFocus: ['xUnit (1,821)', 'GitHub Actions', 'Docker Compose', 'Caddy Blue/Green', 'Healthcheck Rollback'],
@@ -365,12 +365,12 @@ export const profile: ProfileData = {
           highlights: {
             en: [
               'Bootstrapped 4-layer Clean Architecture (Domain, Application, Infrastructure, API) and mapped VClosetVersion30Context across 35 PostgreSQL v3.0 entities with Native Enums and optimized INT foreign keys.',
-              'Containerized the API and Nginx with Docker Compose and configured GitHub Actions CI/CD for automated build, test, and deployment to Viettel Cloud VPS.',
+              'Provisioned the Viettel Cloud VPS and containerized the API + Nginx reverse proxy with a Blue/Green Zero-Downtime deploy script (deploy.sh) and GitHub Actions CI/CD.',
               'Built and optimized the public product web landing page (V-ClosetWeb) with Schema.org SoftwareApplication SEO, canonical redirects, and Google Analytics APK download tracking.',
             ],
             vi: [
               'Khởi tạo kiến trúc Clean Architecture 4 tầng (Domain, Application, Infrastructure, API) và cấu hình VClosetVersion30Context cho 35 entities PostgreSQL v3.0 với Native Enums.',
-              'Đóng gói Docker Compose + Nginx và thiết lập GitHub Actions CI/CD tự động build, kiểm thử và triển khai lên Viettel Cloud VPS.',
+              'Tự thuê & cài đặt Viettel Cloud VPS, đóng gói Docker Compose + Nginx với script deploy Blue/Green Zero-Downtime (deploy.sh) và GitHub Actions CI/CD.',
               'Phát triển trang web giới thiệu sản phẩm (V-ClosetWeb) chuẩn SEO Schema.org SoftwareApplication, canonical redirect và theo dõi lượt tải APK qua Google Analytics.',
             ],
           },
@@ -509,19 +509,21 @@ export const profile: ProfileData = {
     {
       id: 'devops-cloud',
       title: {
-        en: 'DevOps & Deployment',
-        vi: 'DevOps & Triển khai Hạ tầng',
+        en: 'Cloud Server & DevOps',
+        vi: 'Cloud Server & DevOps',
       },
       description: {
-        en: 'Shipping containerized backend services with automated quality gates and safe production rollouts.',
-        vi: 'Đóng gói container, tự động hóa kiểm thử/triển khai và vận hành production ổn định.',
+        en: 'Self-provisioning Linux Cloud VPS servers and shipping containerized .NET backends with reverse proxies, security scans, and zero-downtime rollouts.',
+        vi: 'Tự cài đặt & vận hành Linux Cloud VPS, triển khai backend .NET bằng container với reverse proxy, quét bảo mật và phát hành không gián đoạn.',
       },
-      coreItems: ['Docker & Compose', 'GitHub Actions CI/CD', 'Caddy & Nginx'],
+      coreItems: ['Linux Cloud VPS', 'Docker & Compose', 'GitHub Actions CI/CD', 'Caddy & Nginx'],
       supportingItems: [
         'Blue/Green Zero-Downtime',
+        'Cloudflare (DNS, TLS, R2, Workers)',
         'Healthcheck Auto-Rollback',
+        'Docker Disk Auto-Prune',
+        'Trivy Security Scan',
         'Proxy-Aware Rate Limiting',
-        'Linux / Shell Scripting',
       ],
     },
     {
