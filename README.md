@@ -1,6 +1,6 @@
 # Cao Hữu Trí — Backend Engineering Portfolio (.NET 8 & PostgreSQL)
 
-Bilingual (`EN` / `VI`) backend engineering portfolio showcasing .NET 8 Clean Architecture, CQRS, database concurrency design, payment/cloud integrations, automated testing, and CI/CD automation across **HR Connect** (SEP490 Capstone) and **V-Closet** (EXE201 Startup).
+Bilingual (`EN` / `VI`) backend engineering portfolio showcasing .NET 8 Clean Architecture, CQRS, database concurrency design, payment/cloud integrations, automated testing, and Docker & Cloud VPS deployment across **HR Connect** (SEP490 Capstone) and **V-Closet** (EXE201 Startup).
 
 ## Tech Stack
 

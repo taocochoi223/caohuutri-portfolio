@@ -46,9 +46,7 @@ export function JourneySection({ profile, lang }: JourneySectionProps) {
               <div className="flex flex-wrap items-center gap-3 font-mono text-xs text-slate-500 dark:text-slate-400">
                 <span>{profile.education.period}</span>
                 <span>•</span>
-                <span>
-                  {copy.studentIdLabel}: {profile.education.studentId}
-                </span>
+                <span>{profile.location[lang]}</span>
               </div>
             </div>
 

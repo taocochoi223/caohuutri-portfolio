@@ -20,8 +20,8 @@ export const profile: ProfileData = {
     vi: 'Sẵn sàng cho vị trí Backend .NET Developer',
   },
   heroSummary: {
-    en: 'Final-year Software Engineering student at FPT University, former FPT Software OJT Intern, and #1 contributor across two production-architected systems. I specialize in Backend engineering with .NET 8 Clean Architecture, CQRS, concurrency-safe PostgreSQL workflows, payment/cloud integrations, xUnit testing, and deploying containerized backends to Linux Cloud VPS. I also have working familiarity with React & TypeScript to integrate APIs, debug real-time flows end-to-end, and support admin/portal UI delivery when needed.',
-    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT, từng thực tập OJT tại FPT Software và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Tôi chuyên sâu về Backend .NET 8 Clean Architecture, CQRS, xử lý đồng thời trên PostgreSQL, tích hợp thanh toán/cloud, kiểm thử xUnit, đóng gói Docker và triển khai ứng dụng lên Linux Cloud VPS. Bên cạnh đó, tôi có nền tảng làm việc với React & TypeScript ở mức tích hợp API, kiểm thử luồng realtime end-to-end và hỗ trợ dựng/chỉnh sửa giao diện quản trị khi team cần.',
+    en: 'Final-year Software Engineering student at FPT University and former FPT Software OJT Intern, ranking #1 contributor across two production-architected .NET 8 + PostgreSQL systems. I specialize in Clean Architecture, CQRS, concurrency-safe workflows, cloud/payment integrations, xUnit testing, and Docker deployment on Linux Cloud VPS — with practical React/TypeScript familiarity for API integration.',
+    vi: 'Sinh viên năm cuối Kỹ thuật Phần mềm tại Đại học FPT, từng thực tập OJT tại FPT Software và là #1 contributor ở hai hệ thống .NET 8 + PostgreSQL chuẩn production. Tôi chuyên sâu về Clean Architecture, CQRS, xử lý đồng thời, tích hợp thanh toán/cloud, kiểm thử xUnit và triển khai Docker trên Linux Cloud VPS — đồng thời phối hợp tích hợp API phía React/TypeScript.',
   },
   location: {
     en: 'Ho Chi Minh City, Vietnam',
@@ -180,8 +180,8 @@ export const profile: ProfileData = {
         'GitHub Actions',
       ],
       diagramTitle: {
-        en: 'Production Architecture & Blue/Green Topology',
-        vi: 'Kiến trúc Production & Hạ tầng Blue/Green',
+        en: 'System Architecture & Deployment Flow',
+        vi: 'Kiến trúc Hệ thống & Luồng Triển khai',
       },
       diagramCaption: {
         en: 'Verified architecture across HRConnect (.NET 8), HRConnect-FE (React 18), ai-service-v2 (FastAPI), and Caddy edge routing.',
@@ -316,8 +316,8 @@ export const profile: ProfileData = {
         vi: 'Repository trên GitHub cá nhân',
       },
       summary: {
-        en: 'Cross-platform AI fashion & smart wardrobe backend built on ASP.NET Core 8 Clean Architecture (29 controllers, 167 REST endpoints, 35 entities, 3 SignalR hubs), serving both Mobile App (94 endpoints) and Admin Web Portal (73 endpoints) with PayOS billing, RBAC, multi-channel notifications, and Viettel VPS CI/CD.',
-        vi: 'Hệ thống Backend thời trang AI & quản lý tủ đồ xây dựng trên ASP.NET Core 8 Clean Architecture (29 controllers, 167 REST endpoints, 35 entities, 3 SignalR hubs), phục vụ đồng thời Mobile App (94 endpoints) và Web Admin (73 endpoints) với thanh toán PayOS, phân quyền RBAC, thông báo đa kênh và CI/CD lên Viettel VPS.',
+        en: 'Cross-platform AI fashion & smart wardrobe backend built on ASP.NET Core 8 Clean Architecture (29 controllers, 167 REST endpoints, 35 entities, 3 SignalR hubs), serving both Mobile App (94 endpoints) and Admin Web Portal (73 endpoints) with PayOS billing, RBAC, multi-channel notifications, and Docker deployment on Viettel Cloud VPS.',
+        vi: 'Hệ thống Backend thời trang AI & quản lý tủ đồ xây dựng trên ASP.NET Core 8 Clean Architecture (29 controllers, 167 REST endpoints, 35 entities, 3 SignalR hubs), phục vụ đồng thời Mobile App (94 endpoints) và Web Admin (73 endpoints) với thanh toán PayOS, phân quyền RBAC, thông báo đa kênh và triển khai Docker trên Viettel Cloud VPS.',
       },
       scaleBadges: [
         '29 Controllers',
@@ -355,12 +355,12 @@ export const profile: ProfileData = {
         {
           id: 'arch-cicd',
           label: {
-            en: 'Architecture, DB & CI/CD',
-            vi: 'Kiến trúc, DB & CI/CD',
+            en: 'Architecture, DB & Deploy',
+            vi: 'Kiến trúc, DB & Triển khai',
           },
           summary: {
-            en: 'Bootstrapped the ASP.NET Core 8 Clean Architecture foundation, PostgreSQL v3.0 schema, and automated Viettel Cloud VPS deployment.',
-            vi: 'Khởi tạo nền tảng ASP.NET Core 8 Clean Architecture, ánh xạ CSDL PostgreSQL v3.0 và tự động hóa triển khai lên Viettel Cloud VPS.',
+            en: 'Bootstrapped the ASP.NET Core 8 Clean Architecture foundation, PostgreSQL v3.0 schema, and Docker deployment on Viettel Cloud VPS.',
+            vi: 'Khởi tạo nền tảng ASP.NET Core 8 Clean Architecture, ánh xạ CSDL PostgreSQL v3.0 và triển khai Docker trên Viettel Cloud VPS.',
           },
           highlights: {
             en: [
@@ -575,8 +575,8 @@ export const profile: ProfileData = {
         vi: 'Đại học FPT • Nhóm Khởi nghiệp',
       },
       description: {
-        en: 'Acted as Lead Backend Developer (#1 contributor with 95+ non-merge commits) for a 29-controller / 167-endpoint platform serving Mobile App & Admin Web. Built Clean Architecture + PostgreSQL v3.0 setup, Viettel VPS CI/CD, PayOS/manual billing, RBAC & Admin Dashboard, and SignalR/FCM/Resend notifications.',
-        vi: 'Đảm nhiệm Lead Backend Developer (#1 contributor với 95+ commits code thực) cho hệ thống 29 controllers / 167 REST endpoints phục vụ Mobile App & Web Admin. Thiết kế Clean Architecture + PostgreSQL v3.0, Viettel VPS CI/CD, thanh toán PayOS/chuyển khoản, RBAC & Admin Dashboard và thông báo SignalR/FCM/Resend.',
+        en: 'Acted as Lead Backend Developer (#1 contributor with 95+ non-merge commits) for a 29-controller / 167-endpoint platform serving Mobile App & Admin Web. Built Clean Architecture + PostgreSQL v3.0 setup, Docker deployment on Viettel Cloud VPS, PayOS/manual billing, RBAC & Admin Dashboard, and SignalR/FCM/Resend notifications.',
+        vi: 'Đảm nhiệm Lead Backend Developer (#1 contributor với 95+ commits code thực) cho hệ thống 29 controllers / 167 REST endpoints phục vụ Mobile App & Web Admin. Thiết kế Clean Architecture + PostgreSQL v3.0, triển khai Docker trên Viettel Cloud VPS, thanh toán PayOS/chuyển khoản, RBAC & Admin Dashboard và thông báo SignalR/FCM/Resend.',
       },
       tags: ['ASP.NET Core 8', 'PayOS', 'SignalR', 'Firebase FCM', 'Google OAuth'],
     },
@@ -596,23 +596,6 @@ export const profile: ProfileData = {
         vi: 'Hoàn thành kỳ thực tập doanh nghiệp 4 tháng thuộc chương trình .NET trên nền tảng microservices HematologyLab (48 commits). Trực tiếp tích hợp API Authentication & IAM (gắn JWT token, xác nhận email, đồng bộ vai trò, Permission Dashboard) và xây dựng các luồng quản trị Bệnh nhân/Nhân sự (AdminPatientService, AdminStaffService) bằng React 18 + TypeScript + Axios.',
       },
       tags: ['FPT Software OJT', 'React 18 & TypeScript', 'IAM & RBAC Integration', 'Axios & TanStack Query', 'GitLab CI/Flow'],
-    },
-    {
-      id: 'fpt-edu',
-      period: '2022 – 2026',
-      title: {
-        en: 'B.S. in Software Engineering (SE184047)',
-        vi: 'Kỹ sư Kỹ thuật Phần mềm (SE184047)',
-      },
-      organization: {
-        en: 'FPT University',
-        vi: 'Đại học FPT',
-      },
-      description: {
-        en: 'Completed core software engineering curriculum covering OOP, Data Structures & Algorithms, Database Systems, Web Architecture, Software Testing, and real-world team capstone delivery.',
-        vi: 'Hoàn thành chương trình Kỹ thuật Phần mềm: OOP, Cấu trúc dữ liệu & Giải thuật, Hệ quản trị CSDL, Kiến trúc Web, Kiểm thử phần mềm và triển khai dự án nhóm thực tế.',
-      },
-      tags: ['Software Engineering', 'Clean Code', 'Databases', 'Team Delivery'],
     },
   ],
   certifications: [

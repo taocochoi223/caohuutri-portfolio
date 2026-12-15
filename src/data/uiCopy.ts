@@ -97,7 +97,7 @@ export const uiCopy: Record<
       eyebrow: 'FEATURED ENGINEERING CASE STUDIES',
       title: 'Production-Architected Systems',
       subtitle:
-        'Deep dives into real systems where I led backend architecture, concurrency safety, third-party integrations, and automated deployment.',
+        'Deep dives into real systems where I led backend architecture, concurrency safety, third-party integrations, and Cloud VPS deployment.',
       roleLabel: 'Role & Contribution',
       stackLabel: 'Verified Tech Stack',
       deepDiveLabel: 'Engineering Deep-Dives',
@@ -110,7 +110,7 @@ export const uiCopy: Record<
       eyebrow: 'TECHNICAL CAPABILITIES',
       title: 'Engineering Stack & Practices',
       subtitle:
-        'Grouped by responsibility across API design, database concurrency, third-party integrations, DevOps automation, and automated testing.',
+        'Grouped by responsibility across API design, database concurrency, third-party integrations, Cloud VPS deployment, and automated testing.',
       coreLabel: 'Core',
       alsoUsedLabel: 'Production Patterns & Tools',
     },
@@ -171,7 +171,7 @@ export const uiCopy: Record<
       eyebrow: 'DỰ ÁN KỸ THUẬT TIÊU BIỂU',
       title: 'Các Hệ thống Thiết kế Chuẩn Production',
       subtitle:
-        'Phân tích chi tiết các hệ thống thực tế nơi tôi trực tiếp phụ trách kiến trúc Backend, an toàn đồng thời, tích hợp dịch vụ ngoài và CI/CD.',
+        'Phân tích chi tiết các hệ thống thực tế nơi tôi trực tiếp phụ trách kiến trúc Backend, an toàn đồng thời, tích hợp dịch vụ ngoài và triển khai Cloud VPS.',
       roleLabel: 'Vai trò & Đóng góp',
       stackLabel: 'Công nghệ sử dụng',
       deepDiveLabel: 'Phân tích Kỹ thuật Chuyên sâu',
@@ -184,7 +184,7 @@ export const uiCopy: Record<
       eyebrow: 'NĂNG LỰC KỸ THUẬT',
       title: 'Công nghệ & Quy trình Phát triển',
       subtitle:
-        'Phân loại theo từng lớp trách nhiệm: thiết kế API, xử lý đồng thời CSDL, tích hợp dịch vụ ngoài, DevOps và kiểm thử tự động.',
+        'Phân loại theo từng lớp trách nhiệm: thiết kế API, xử lý đồng thời CSDL, tích hợp dịch vụ ngoài, triển khai Cloud VPS và kiểm thử tự động.',
       coreLabel: 'Trọng tâm',
       alsoUsedLabel: 'Mẫu thiết kế & Công cụ thực chiến',
     },

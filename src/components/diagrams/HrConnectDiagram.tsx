@@ -60,10 +60,10 @@ export function HrConnectDiagram() {
         Caddy TLS
       </text>
       <text x="287" y="168" textAnchor="middle" className="fill-slate-600 text-[10.5px] dark:fill-slate-300">
-        Blue / Green Switch
+        Reverse Proxy &amp; HTTPS
       </text>
       <text x="287" y="185" textAnchor="middle" className="fill-slate-600 text-[10.5px] dark:fill-slate-300">
-        Health-Gated Rollback
+        Docker Compose Stack
       </text>
 
       {/* Core .NET 8 Backend */}
