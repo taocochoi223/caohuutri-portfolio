@@ -316,15 +316,16 @@ export const profile: ProfileData = {
         vi: 'Repository trên GitHub cá nhân',
       },
       summary: {
-        en: 'Monetized consumer fashion platform built on ASP.NET Core 8 Clean Architecture and PostgreSQL Native Enums, powering mobile and web clients with PayOS billing, multi-channel notifications, OAuth, and admin analytics.',
-        vi: 'Nền tảng thời trang hướng người dùng xây dựng trên ASP.NET Core 8 Clean Architecture và PostgreSQL Native Enums, phục vụ Web & Mobile với cổng thanh toán PayOS, thông báo đa kênh, Google OAuth và hệ thống phân tích quản trị.',
+        en: 'Cross-platform AI fashion & smart wardrobe backend built on ASP.NET Core 8 Clean Architecture (29 controllers, 167 REST endpoints, 35 entities, 3 SignalR hubs), serving both Mobile App (94 endpoints) and Admin Web Portal (73 endpoints) with PayOS billing, RBAC, multi-channel notifications, and Viettel VPS CI/CD.',
+        vi: 'Hệ thống Backend thời trang AI & quản lý tủ đồ xây dựng trên ASP.NET Core 8 Clean Architecture (29 controllers, 167 REST endpoints, 35 entities, 3 SignalR hubs), phục vụ đồng thời Mobile App (94 endpoints) và Web Admin (73 endpoints) với thanh toán PayOS, phân quyền RBAC, thông báo đa kênh và CI/CD lên Viettel VPS.',
       },
       scaleBadges: [
-        'Clean Architecture',
-        'PostgreSQL Native Enums',
-        'PayOS + Webhook',
-        'SignalR + FCM + Resend',
-        'Google Play API',
+        '29 Controllers',
+        '167 REST Endpoints',
+        '94 Mobile / 73 Admin APIs',
+        '35 Entities',
+        '3 SignalR Hubs',
+        'Viettel VPS CI/CD',
       ],
       techStack: [
         'ASP.NET Core 8 Web API',
@@ -352,6 +353,80 @@ export const profile: ProfileData = {
       },
       deepDives: [
         {
+          id: 'arch-cicd',
+          label: {
+            en: 'Architecture, DB & CI/CD',
+            vi: 'Kiến trúc, DB & CI/CD',
+          },
+          summary: {
+            en: 'Bootstrapped the ASP.NET Core 8 Clean Architecture foundation, PostgreSQL v3.0 schema, and automated Viettel Cloud VPS deployment.',
+            vi: 'Khởi tạo nền tảng ASP.NET Core 8 Clean Architecture, ánh xạ CSDL PostgreSQL v3.0 và tự động hóa triển khai lên Viettel Cloud VPS.',
+          },
+          highlights: {
+            en: [
+              'Bootstrapped 4-layer Clean Architecture (Domain, Application, Infrastructure, API) and mapped VClosetVersion30Context across 35 PostgreSQL v3.0 entities with Native Enums and optimized INT foreign keys.',
+              'Containerized the API and Nginx with Docker Compose and configured GitHub Actions CI/CD for automated build, test, and deployment to Viettel Cloud VPS.',
+              'Built and optimized the public product web landing page (V-ClosetWeb) with Schema.org SoftwareApplication SEO, canonical redirects, and Google Analytics APK download tracking.',
+            ],
+            vi: [
+              'Khởi tạo kiến trúc Clean Architecture 4 tầng (Domain, Application, Infrastructure, API) và cấu hình VClosetVersion30Context cho 35 entities PostgreSQL v3.0 với Native Enums.',
+              'Đóng gói Docker Compose + Nginx và thiết lập GitHub Actions CI/CD tự động build, kiểm thử và triển khai lên Viettel Cloud VPS.',
+              'Phát triển trang web giới thiệu sản phẩm (V-ClosetWeb) chuẩn SEO Schema.org SoftwareApplication, canonical redirect và theo dõi lượt tải APK qua Google Analytics.',
+            ],
+          },
+          techFocus: ['Clean Architecture', 'PostgreSQL v3.0', 'Docker & Nginx', 'GitHub Actions', 'Viettel VPS'],
+        },
+        {
+          id: 'mobile-apis',
+          label: {
+            en: 'Mobile APIs & Notifications',
+            vi: 'Mobile APIs & Thông báo',
+          },
+          summary: {
+            en: 'Powered core Mobile App authentication, user social features, and unified multi-channel notifications across 94 Mobile/User endpoints.',
+            vi: 'Xây dựng các API cốt lõi cho Mobile App (xác thực, hồ sơ/tương tác người dùng) và hệ thống thông báo đa kênh trên 94 Mobile/User endpoints.',
+          },
+          highlights: {
+            en: [
+              'Built core Mobile App APIs: AuthController (11 endpoints: JWT, Google OAuth, OTP verification, Terms of Service tracking) and UsersController (11 endpoints: profiles, avatars, social following).',
+              'Engineered unified NotificationService & NotificationsController (12 endpoints) combining SignalR real-time hubs, FirebaseAdmin (FCM) mobile push delivery, and Resend transactional/broadcast HTML emails.',
+              'Supported user-targeted and role-targeted notification routing along with real-time wardrobe, outfit, and community workflows.',
+            ],
+            vi: [
+              'Xây dựng các API Mobile cốt lõi: AuthController (11 endpoints: JWT, Google OAuth, xác thực OTP, lưu điều khoản) và UsersController (11 endpoints: hồ sơ, avatar, theo dõi bạn bè).',
+              'Thiết kế NotificationService & NotificationsController (12 endpoints) hợp nhất SignalR Hub realtime, FirebaseAdmin FCM (push notification Mobile) và Resend (email giao dịch/broadcast).',
+              'Hỗ trợ định tuyến thông báo theo người dùng hoặc nhóm vai trò, đồng bộ với các luồng tủ đồ, phối đồ và cộng đồng.',
+            ],
+          },
+          techFocus: ['AuthController (11)', 'UsersController (11)', 'SignalR', 'FirebaseAdmin FCM', 'Resend Email'],
+        },
+        {
+          id: 'admin-web-apis',
+          label: {
+            en: 'Admin Web APIs & RBAC',
+            vi: 'Admin Web APIs & Phân quyền',
+          },
+          summary: {
+            en: 'Delivered permission-based RBAC, user moderation, revenue analytics, and Google Play review monitoring for the 73-endpoint Admin Web console.',
+            vi: 'Phát triển hệ thống phân quyền RBAC, quản trị người dùng, báo cáo doanh thu và đồng bộ đánh giá app cho hệ thống 73 Admin Web endpoints.',
+          },
+          highlights: {
+            en: [
+              'Engineered core Admin Web Portal APIs (part of 15 Admin controllers / 73 Admin endpoints), including permission-based authorization via AdminPermissionsController (6 endpoints) and AdminPermissionService.',
+              'Built AdminUsersController (9 endpoints) & AdminUserService for user administration, account banning/unbanning, deactivation, and moderation workflows.',
+              'Developed AdminDashboardController (7 endpoints) & AdminDashboardService (revenue charts, role metrics, system alerts) plus GooglePlayReviewService pulling live reviews via Google Play AndroidPublisher v3 API.',
+              'Integrated these Admin APIs directly into the V-Closet Admin Web Portal (token-refresh auth service, SignalR real-time admin notifications, user/permission & subscription/finance management).',
+            ],
+            vi: [
+              'Phát triển các API trọng yếu cho Web Admin (thuộc 15 Admin controllers / 73 Admin endpoints), bao gồm phân quyền theo permission qua AdminPermissionsController (6 endpoints) & AdminPermissionService.',
+              'Xây dựng AdminUsersController (9 endpoints) & AdminUserService xử lý quản trị tài khoản, khóa/mở khóa, vô hiệu hóa và kiểm duyệt.',
+              'Phát triển AdminDashboardController (7 endpoints) & AdminDashboardService (biểu đồ doanh thu, thống kê vai trò, cảnh báo hệ thống) và GooglePlayReviewService kéo đánh giá từ Google Play AndroidPublisher v3 API.',
+              'Trực tiếp tích hợp các API quản trị này vào V-Closet Admin Web Portal (dịch vụ API tự refresh token, thông báo SignalR realtime, quản lý người dùng/quyền hạn & gói cước/tài chính).',
+            ],
+          },
+          techFocus: ['RBAC Permissions (6)', 'AdminUsers (9)', 'AdminDashboard (7)', 'Google Play API', 'Web Admin'],
+        },
+        {
           id: 'payments-subs',
           label: {
             en: 'Payments & Subscriptions',
@@ -363,65 +438,17 @@ export const profile: ProfileData = {
           },
           highlights: {
             en: [
-              'Integrated PayOS Payment Gateway with automated checkout creation and webhook verification for real-time subscription activation.',
-              'Built ManualPaymentService for bank transfer submissions with admin notification alerts and approval/rejection workflows.',
-              'Implemented AdminSubscriptionService and CouponService covering plan management, discount validation, and subscription revocation.',
+              'Integrated PayOS Payment Gateway with automated checkout creation and webhook verification for real-time Premium subscription activation.',
+              'Built ManualPaymentService & ManualPaymentController (5 endpoints) for bank transfer submissions with admin alerts and approval/rejection workflows.',
+              'Implemented SubscriptionsController (5 endpoints), AdminSubscriptionsController / AdminPremiumSubscriptionsController (9 endpoints), and CouponService / AdminCouponsController (5 endpoints) for full plan & promo lifecycle management.',
             ],
             vi: [
               'Tích hợp cổng thanh toán PayOS kèm xử lý Webhook xác thực giao dịch và kích hoạt gói Premium tự động.',
-              'Xây dựng ManualPaymentService cho phép người dùng gửi minh chứng chuyển khoản và Admin duyệt/từ chối kèm thông báo.',
-              'Phát triển AdminSubscriptionService và CouponService quản lý gói cước, kiểm tra mã giảm giá và thu hồi gói.',
+              'Xây dựng ManualPaymentService & ManualPaymentController (5 endpoints) cho phép gửi minh chứng chuyển khoản và Admin duyệt/từ chối kèm thông báo.',
+              'Triển khai SubscriptionsController (5 endpoints), AdminSubscriptionsController / AdminPremiumSubscriptionsController (9 endpoints) và CouponService / AdminCouponsController (5 endpoints) quản lý trọn vòng đời gói cước & mã giảm giá.',
             ],
           },
-          techFocus: ['PayOS SDK & Webhook', 'Manual Bank Transfer', 'Subscription Lifecycle', 'Coupon Engine'],
-        },
-        {
-          id: 'notifications',
-          label: {
-            en: 'Multi-Channel Notifications',
-            vi: 'Thông báo Đa kênh',
-          },
-          summary: {
-            en: 'Unified real-time web alerts, mobile push notifications, and transactional emails behind a single application service.',
-            vi: 'Hợp nhất thông báo web realtime, push mobile và email giao dịch thông qua một tầng dịch vụ tập trung.',
-          },
-          highlights: {
-            en: [
-              'Engineered NotificationService combining SignalR real-time hubs for web updates with FirebaseAdmin (FCM) push delivery for mobile devices.',
-              'Integrated ResendEmailService with clean HTML templates for OTP verification, payment approvals, and admin broadcast announcements.',
-              'Supported user-targeted and role-targeted notification routing across customer and admin portals.',
-            ],
-            vi: [
-              'Xây dựng NotificationService kết hợp SignalR Hub (realtime trên Web) và FirebaseAdmin FCM (push notification trên Mobile).',
-              'Tích hợp ResendEmailService với template HTML chuẩn cho email OTP, xác nhận thanh toán và thông báo hàng loạt.',
-              'Hỗ trợ định tuyến thông báo theo từng người dùng cụ thể hoặc theo nhóm vai trò quản trị.',
-            ],
-          },
-          techFocus: ['SignalR', 'Firebase Admin (FCM)', 'Resend Email', 'Broadcast Templates'],
-        },
-        {
-          id: 'auth-analytics',
-          label: {
-            en: 'Auth & Admin Analytics',
-            vi: 'Xác thực & Quản trị Analytics',
-          },
-          summary: {
-            en: 'Delivered secure multi-provider authentication, social user features, and operational dashboards for startup founders.',
-            vi: 'Hoàn thiện xác thực đa phương thức, tính năng mạng xã hội người dùng và dashboard vận hành cho đội ngũ sáng lập.',
-          },
-          highlights: {
-            en: [
-              'Implemented AuthService supporting JWT authentication, Google OAuth sign-in, OTP verification, and Terms of Service agreement tracking.',
-              'Built AdminDashboardService delivering revenue charts, active subscription metrics, role breakdowns, and actionable system alerts.',
-              'Integrated Google Play AndroidPublisher v3 API via GooglePlayReviewService to pull mobile app reviews directly into the admin console.',
-            ],
-            vi: [
-              'Triển khai AuthService hỗ trợ JWT, đăng nhập Google OAuth, xác thực OTP và lưu dấu chấp thuận điều khoản dịch vụ.',
-              'Phát triển AdminDashboardService cung cấp biểu đồ doanh thu, chỉ số gói cước, thống kê người dùng và cảnh báo hệ thống.',
-              'Tích hợp Google Play AndroidPublisher v3 API qua GooglePlayReviewService để đồng bộ đánh giá ứng dụng về trang Admin.',
-            ],
-          },
-          techFocus: ['Google OAuth', 'JWT & OTP', 'AdminDashboardService', 'Google Play API', 'PostgreSQL Enums'],
+          techFocus: ['PayOS SDK & Webhook', 'Manual Bank Transfer', 'Subscriptions & Plans', 'Coupon Engine'],
         },
       ],
     },
@@ -548,8 +575,8 @@ export const profile: ProfileData = {
         vi: 'Đại học FPT • Nhóm Khởi nghiệp',
       },
       description: {
-        en: 'Acted as Lead Backend Developer (#1 contributor with 95+ non-merge commits) implementing PayOS webhooks, manual bank transfer workflows, subscriptions, multi-channel notifications (SignalR + FCM + Resend), and Admin Dashboard analytics.',
-        vi: 'Đảm nhiệm Lead Backend Developer (#1 contributor với 95+ commits code thực): tích hợp PayOS webhook, duyệt chuyển khoản thủ công, gói Premium, thông báo đa kênh (SignalR + FCM + Resend) và Admin Dashboard.',
+        en: 'Acted as Lead Backend Developer (#1 contributor with 95+ non-merge commits) for a 29-controller / 167-endpoint platform serving Mobile App & Admin Web. Built Clean Architecture + PostgreSQL v3.0 setup, Viettel VPS CI/CD, PayOS/manual billing, RBAC & Admin Dashboard, and SignalR/FCM/Resend notifications.',
+        vi: 'Đảm nhiệm Lead Backend Developer (#1 contributor với 95+ commits code thực) cho hệ thống 29 controllers / 167 REST endpoints phục vụ Mobile App & Web Admin. Thiết kế Clean Architecture + PostgreSQL v3.0, Viettel VPS CI/CD, thanh toán PayOS/chuyển khoản, RBAC & Admin Dashboard và thông báo SignalR/FCM/Resend.',
       },
       tags: ['ASP.NET Core 8', 'PayOS', 'SignalR', 'Firebase FCM', 'Google OAuth'],
     },

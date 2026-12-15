@@ -34,10 +34,10 @@ export function VClosetDiagram() {
         WEB CLIENT
       </text>
       <text x="102" y="96" textAnchor="middle" className="fill-slate-900 text-[12.5px] font-semibold dark:fill-slate-100">
-        V-ClosetWeb
+        V-Closet Admin &amp; Web
       </text>
       <text x="102" y="113" textAnchor="middle" className="fill-slate-500 text-[10px] dark:fill-slate-400">
-        Admin &amp; User Portal
+        Admin Portal • Landing SEO
       </text>
 
       <rect

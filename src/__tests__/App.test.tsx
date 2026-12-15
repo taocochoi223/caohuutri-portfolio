@@ -81,12 +81,12 @@ describe('Cao Huu Tri Portfolio App', () => {
     expect(within(hrPanel).getByText(/Lớp 1 \(Đồng bộ\)/i)).toBeInTheDocument();
 
     const vcTablist = screen.getByRole('tablist', { name: /V-Closet engineering deep-dives/i });
-    const notifTab = within(vcTablist).getByRole('tab', { name: /Thông báo Đa kênh/i });
+    const notifTab = within(vcTablist).getByRole('tab', { name: /Mobile APIs & Thông báo/i });
     await user.click(notifTab);
 
     expect(notifTab).toHaveAttribute('aria-selected', 'true');
-    const vcPanel = screen.getByRole('tabpanel', { name: /Thông báo Đa kênh/i });
-    expect(within(vcPanel).getByText(/FirebaseAdmin FCM/i)).toBeInTheDocument();
+    const vcPanel = screen.getByRole('tabpanel', { name: /Mobile APIs & Thông báo/i });
+    expect(within(vcPanel).getByText(/NotificationsController \(12 endpoints\)/i)).toBeInTheDocument();
   });
 
   it('updates Copy Email button feedback state when clicked', async () => {
