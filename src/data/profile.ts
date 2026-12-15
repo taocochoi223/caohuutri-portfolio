@@ -465,7 +465,14 @@ export const profile: ProfileData = {
         vi: 'Thiết kế API .NET dễ bảo trì, dễ test, tách biệt rõ ràng giữa nghiệp vụ và hạ tầng.',
       },
       coreItems: ['.NET 8 Minimal API', 'ASP.NET Core Web API', 'Clean Architecture', 'CQRS (MediatR)', 'C#'],
-      supportingItems: ['FluentValidation', 'SignalR', 'Hosted Background Workers', 'Dynamic RBAC', 'RESTful Design'],
+      supportingItems: [
+        '3-Tier / N-Tier Architecture',
+        'FluentValidation',
+        'SignalR',
+        'Hosted Background Workers',
+        'Dynamic RBAC',
+        'RESTful Design',
+      ],
     },
     {
       id: 'database',
@@ -477,7 +484,7 @@ export const profile: ProfileData = {
         en: 'Protecting financial and identity state transitions against race conditions.',
         vi: 'Bảo vệ tính toàn vẹn dữ liệu tài chính và định danh trước các lỗi tranh chấp đồng thời.',
       },
-      coreItems: ['PostgreSQL 16', 'Entity Framework Core 8', 'Npgsql'],
+      coreItems: ['PostgreSQL 16', 'SQL Server', 'Entity Framework Core 8', 'Npgsql'],
       supportingItems: [
         'pg_advisory_xact_lock',
         'Row Locks (FOR UPDATE)',
