@@ -20,8 +20,8 @@ export const profile: ProfileData = {
     vi: 'Sẵn sàng cho vị trí Backend .NET Developer',
   },
   heroSummary: {
-    en: 'Final-year Software Engineering student at FPT University, former FPT Software OJT Intern, and #1 contributor across two production-architected systems. I specialize in Backend engineering with .NET 8 Clean Architecture, CQRS, concurrency-safe PostgreSQL workflows, payment/cloud integrations, xUnit testing, and zero-downtime Docker CI/CD. I also have working familiarity with React & TypeScript to integrate APIs, debug real-time flows end-to-end, and support admin/portal UI delivery when needed.',
-    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT, từng thực tập OJT tại FPT Software và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Tôi chuyên sâu về Backend .NET 8 Clean Architecture, CQRS, xử lý đồng thời trên PostgreSQL, tích hợp thanh toán/cloud, kiểm thử xUnit và triển khai Docker CI/CD không gián đoạn. Bên cạnh đó, tôi có nền tảng làm việc với React & TypeScript ở mức tích hợp API, kiểm thử luồng realtime end-to-end và hỗ trợ dựng/chỉnh sửa giao diện quản trị khi team cần.',
+    en: 'Final-year Software Engineering student at FPT University, former FPT Software OJT Intern, and #1 contributor across two production-architected systems. I specialize in Backend engineering with .NET 8 Clean Architecture, CQRS, concurrency-safe PostgreSQL workflows, payment/cloud integrations, xUnit testing, and deploying containerized backends to Linux Cloud VPS. I also have working familiarity with React & TypeScript to integrate APIs, debug real-time flows end-to-end, and support admin/portal UI delivery when needed.',
+    vi: 'Sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học FPT, từng thực tập OJT tại FPT Software và là thành viên đóng góp nhiều nhất (#1 contributor) ở hai hệ thống thiết kế theo chuẩn production. Tôi chuyên sâu về Backend .NET 8 Clean Architecture, CQRS, xử lý đồng thời trên PostgreSQL, tích hợp thanh toán/cloud, kiểm thử xUnit, đóng gói Docker và triển khai ứng dụng lên Linux Cloud VPS. Bên cạnh đó, tôi có nền tảng làm việc với React & TypeScript ở mức tích hợp API, kiểm thử luồng realtime end-to-end và hỗ trợ dựng/chỉnh sửa giao diện quản trị khi team cần.',
   },
   location: {
     en: 'Ho Chi Minh City, Vietnam',
@@ -67,7 +67,7 @@ export const profile: ProfileData = {
     focus: '.NET 8 Minimal/Web API • Clean Architecture • CQRS',
     architecture: 'PostgreSQL 16 • Advisory Locks • SignalR • R2 / S3',
     integrations: 'VNPay • PayOS • Firebase FCM • Resend • OAuth',
-    verifiedScale: '620+ commits | 1,821 BE tests | Blue/Green CD',
+    verifiedScale: '620+ commits | 1,821 BE tests | 2 Cloud VPS Apps',
     status: 'READY_FOR_BACKEND_TEAMS',
   },
   metrics: [
@@ -109,14 +109,14 @@ export const profile: ProfileData = {
     },
     {
       id: 'deploy',
-      value: 'Zero-Downtime',
+      value: '2 Live Apps',
       label: {
-        en: 'Blue/Green CI/CD',
-        vi: 'Triển khai Blue/Green CI/CD',
+        en: 'Cloud VPS Deployments',
+        vi: 'Triển khai Cloud VPS',
       },
       detail: {
-        en: 'Docker Compose + Caddy upstream switch & auto-rollback',
-        vi: 'Docker Compose + Caddy chuyển luồng & tự động rollback',
+        en: 'Self-deployed HR Connect & V-Closet on Linux Cloud VPS with Docker & Cloudflare',
+        vi: 'Tự thuê & triển khai HR Connect và V-Closet trên Linux Cloud VPS với Docker & Cloudflare',
       },
     },
   ],
@@ -134,8 +134,8 @@ export const profile: ProfileData = {
       },
       period: '09/2026 – 12/2026',
       role: {
-        en: 'Core Backend Developer, System Architect & DevOps',
-        vi: 'Core Backend Developer, Kiến trúc Hệ thống & DevOps',
+        en: 'Core Backend Developer & Deployment Owner',
+        vi: 'Core Backend Developer & Phụ trách Triển khai',
       },
       teamContext: {
         en: 'Team of 5 • FPT University',
@@ -160,7 +160,7 @@ export const profile: ProfileData = {
         '88 RBAC Permissions',
         '12 Background Workers',
         '1,821 BE Tests',
-        'Blue/Green CD',
+        'Docker & Cloud VPS',
       ],
       techStack: [
         '.NET 8 Minimal API',
@@ -263,26 +263,26 @@ export const profile: ProfileData = {
         {
           id: 'testing-cicd',
           label: {
-            en: 'Testing & Blue/Green CI/CD',
-            vi: 'Kiểm thử & Blue/Green CI/CD',
+            en: 'Testing & Deployment',
+            vi: 'Kiểm thử & Triển khai',
           },
           summary: {
-            en: 'Automated quality gates across backend services with zero-downtime production rollouts.',
-            vi: 'Tự động hóa kiểm định chất lượng Backend và triển khai production không gián đoạn với cơ chế tự rollback.',
+            en: 'Automated backend testing paired with containerized deployment on Linux Cloud VPS.',
+            vi: 'Kiểm thử tự động tầng Backend kết hợp đóng gói Docker triển khai trên Linux Cloud VPS.',
           },
           highlights: {
             en: [
               'Contributed heavily to the 1,821 Backend xUnit unit and integration test suite, including live Cloudflare R2 and PostgreSQL connectivity checks.',
-              'Configured GitHub Actions CI workflows running dotnet build, test coverage, and Trivy security scanning (High/Critical gates) before merges to dev and main.',
-              'Provisioned the Linux Cloud Server and set up Blue/Green Zero-Downtime Deployment with Docker Compose, Caddy upstream switching, /health/live & /health/ready auto-rollback, and automated Docker disk auto-prune (>= 75%).',
+              'Configured GitHub Actions CI workflows running dotnet build and automated test checks before merging into dev and main.',
+              'Provisioned the Linux Cloud VPS and deployed the stack via Docker Compose with Caddy reverse proxy and /health check verification.',
             ],
             vi: [
               'Đóng góp lớn vào bộ 1,821 Backend xUnit unit & integration tests, bao gồm các bài kiểm thử kết nối thực tế tới Cloudflare R2 và PostgreSQL.',
-              'Thiết lập GitHub Actions CI chạy dotnet build, kiểm thử, coverage và quét bảo mật Trivy (chặn lỗ hổng High/Critical) trước khi merge vào dev và main.',
-              'Tự cấu hình Linux Cloud Server và triển khai Blue/Green Zero-Downtime bằng Docker Compose + Caddy chuyển luồng upstream, kiểm tra /health/live & /health/ready kèm tự rollback và auto-prune dung lượng Docker (>= 75%).',
+              'Cấu hình GitHub Actions CI tự động chạy dotnet build và kiểm thử trước khi merge vào nhánh dev và main.',
+              'Trực tiếp thuê & cài đặt Linux Cloud VPS, chạy hệ thống bằng Docker Compose kèm Caddy reverse proxy và kiểm tra /health khi cập nhật.',
             ],
           },
-          techFocus: ['xUnit (1,821)', 'GitHub Actions', 'Docker Compose', 'Caddy Blue/Green', 'Healthcheck Rollback'],
+          techFocus: ['xUnit (1,821)', 'GitHub Actions', 'Docker Compose', 'Caddy', 'Linux VPS'],
         },
       ],
     },
@@ -325,7 +325,7 @@ export const profile: ProfileData = {
         '94 Mobile / 73 Admin APIs',
         '35 Entities',
         '3 SignalR Hubs',
-        'Viettel VPS CI/CD',
+        'Viettel Cloud VPS',
       ],
       techStack: [
         'ASP.NET Core 8 Web API',
@@ -365,12 +365,12 @@ export const profile: ProfileData = {
           highlights: {
             en: [
               'Bootstrapped 4-layer Clean Architecture (Domain, Application, Infrastructure, API) and mapped VClosetVersion30Context across 35 PostgreSQL v3.0 entities with Native Enums and optimized INT foreign keys.',
-              'Provisioned the Viettel Cloud VPS and containerized the API + Nginx reverse proxy with a Blue/Green Zero-Downtime deploy script (deploy.sh) and GitHub Actions CI/CD.',
+              'Provisioned the Viettel Cloud VPS, containerized the API with Docker Compose + Nginx reverse proxy, and connected GitHub Actions for automated deployments.',
               'Built and optimized the public product web landing page (V-ClosetWeb) with Schema.org SoftwareApplication SEO, canonical redirects, and Google Analytics APK download tracking.',
             ],
             vi: [
               'Khởi tạo kiến trúc Clean Architecture 4 tầng (Domain, Application, Infrastructure, API) và cấu hình VClosetVersion30Context cho 35 entities PostgreSQL v3.0 với Native Enums.',
-              'Tự thuê & cài đặt Viettel Cloud VPS, đóng gói Docker Compose + Nginx với script deploy Blue/Green Zero-Downtime (deploy.sh) và GitHub Actions CI/CD.',
+              'Trực tiếp thuê & cài đặt Viettel Cloud VPS, đóng gói API bằng Docker Compose + Nginx reverse proxy và kết nối GitHub Actions để deploy tự động.',
               'Phát triển trang web giới thiệu sản phẩm (V-ClosetWeb) chuẩn SEO Schema.org SoftwareApplication, canonical redirect và theo dõi lượt tải APK qua Google Analytics.',
             ],
           },
@@ -509,21 +509,19 @@ export const profile: ProfileData = {
     {
       id: 'devops-cloud',
       title: {
-        en: 'Cloud Server & DevOps',
-        vi: 'Cloud Server & DevOps',
+        en: 'Deployment & Cloud VPS',
+        vi: 'Triển khai & Cloud VPS',
       },
       description: {
-        en: 'Self-provisioning Linux Cloud VPS servers and shipping containerized .NET backends with reverse proxies, security scans, and zero-downtime rollouts.',
-        vi: 'Tự cài đặt & vận hành Linux Cloud VPS, triển khai backend .NET bằng container với reverse proxy, quét bảo mật và phát hành không gián đoạn.',
+        en: 'Hands-on experience deploying containerized .NET APIs to Linux Cloud VPS with reverse proxies, DNS/TLS, and basic CI/CD.',
+        vi: 'Kinh nghiệm thực hành đóng gói & triển khai API .NET lên Linux Cloud VPS với reverse proxy, cấu hình DNS/TLS và CI/CD cơ bản.',
       },
-      coreItems: ['Linux Cloud VPS', 'Docker & Compose', 'GitHub Actions CI/CD', 'Caddy & Nginx'],
+      coreItems: ['Docker & Docker Compose', 'Linux Cloud VPS (Setup & Deploy)', 'GitHub Actions (Basic CI/CD)'],
       supportingItems: [
-        'Blue/Green Zero-Downtime',
+        'Nginx & Caddy (Reverse Proxy)',
         'Cloudflare (DNS, TLS, R2, Workers)',
-        'Healthcheck Auto-Rollback',
-        'Docker Disk Auto-Prune',
-        'Trivy Security Scan',
-        'Proxy-Aware Rate Limiting',
+        'Healthcheck & Basic Rollback',
+        'Environment & Secrets Config',
       ],
     },
     {
@@ -560,10 +558,10 @@ export const profile: ProfileData = {
         vi: 'Đại học FPT • Nhóm 5 thành viên',
       },
       description: {
-        en: 'Led Backend Clean Architecture & CQRS setup, Auth/RBAC, Cloudflare R2 storage, 2-layer candidate deduplication with PostgreSQL advisory locks, SignalR sync, xUnit testing, and Blue/Green CI/CD (520+ non-merge commits).',
-        vi: 'Chủ trì thiết kế Backend Clean Architecture & CQRS, Auth/RBAC, lưu trữ Cloudflare R2, chống trùng hồ sơ 2 lớp với advisory lock PostgreSQL, đồng bộ SignalR, kiểm thử xUnit và triển khai Blue/Green CI/CD (520+ commits code thực).',
+        en: 'Led Backend Clean Architecture & CQRS setup, Auth/RBAC, Cloudflare R2 storage, 2-layer candidate deduplication with PostgreSQL advisory locks, SignalR sync, xUnit testing, and Docker deployment on Linux Cloud VPS (520+ non-merge commits).',
+        vi: 'Chủ trì thiết kế Backend Clean Architecture & CQRS, Auth/RBAC, lưu trữ Cloudflare R2, chống trùng hồ sơ 2 lớp với advisory lock PostgreSQL, đồng bộ SignalR, kiểm thử xUnit và triển khai Docker trên Linux Cloud VPS (520+ commits code thực).',
       },
-      tags: ['.NET 8', 'CQRS', 'PostgreSQL', 'xUnit', 'Blue/Green CD'],
+      tags: ['.NET 8', 'CQRS', 'PostgreSQL', 'xUnit', 'Docker & VPS'],
     },
     {
       id: 'exe201',
