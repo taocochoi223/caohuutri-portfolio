@@ -1,4 +1,4 @@
-import { ArrowDownRight, Download, Github, Mail, Terminal } from 'lucide-react';
+import { ArrowDownRight, Download, Github, Linkedin, Mail, Terminal } from 'lucide-react';
 import { Language, ProfileData } from '../types/portfolio';
 import { uiCopy } from '../data/uiCopy';
 
@@ -78,6 +78,18 @@ export function Hero({ profile, lang }: HeroProps) {
                 <Github className="h-4 w-4" />
                 <span>{copy.githubCta}</span>
               </a>
+
+              {profile.linkedinUrl && (
+                <a
+                  href={profile.linkedinUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-500/60 hover:text-sky-600 hover:shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-sky-400/60 dark:hover:text-sky-400"
+                >
+                  <Linkedin className="h-4 w-4" />
+                  <span>LinkedIn</span>
+                </a>
+              )}
 
               {profile.cvUrl && (
                 <a

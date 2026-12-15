@@ -34,7 +34,7 @@ export const profile: ProfileData = {
   githubUrl: 'https://github.com/taocochoi223',
   githubHandle: '@taocochoi223',
   // Set your LinkedIn URL here when available (e.g. 'https://www.linkedin.com/in/caohuutri')
-  linkedinUrl: '',
+  linkedinUrl: 'https://www.linkedin.com/in/tr%C3%AD-cao-432773456/',
   // Place your CV file at public/cv.pdf and set cvUrl: '/cv.pdf' to show the Download CV button.
   cvUrl: '',
   avatarUrl: '/avatar.jpg',
@@ -201,13 +201,13 @@ export const profile: ProfileData = {
           highlights: {
             en: [
               'Bootstrapped HRConnect.Domain, Application, Infrastructure, and Presentation using .NET 8 Minimal APIs, MediatR 14.2, and FluentValidation.',
-              'Modeled 73 PostgreSQL domain entities, 45 /api/v1/* endpoint groups, and a dynamic 88-permission RBAC matrix enforced via PermissionAuthorization.',
-              'Centralized 43 runtime commercial parameters & AI weights in BusinessSettings backed by PostgreSQL without hardcoding rules in handlers.',
+              'Established the initial PostgreSQL data model and collaborated with the 5-member team to scale it to 73 domain entities, 45 /api/v1/* endpoint groups, and an 88-permission dynamic RBAC matrix.',
+              'Followed dynamic configuration conventions via IAdminBusinessSettings (43 PostgreSQL-backed commercial & AI weight settings) to keep business rules out of hardcoded handlers.',
             ],
             vi: [
               'Thiết kế khung Clean Architecture 4 tầng (Domain, Application, Infrastructure, Presentation) với .NET 8 Minimal APIs, MediatR 14.2 và FluentValidation.',
-              'Xây dựng 73 domain entities trên PostgreSQL, 45 nhóm endpoint /api/v1/* và ma trận phân quyền động 88 permissions qua PermissionAuthorization.',
-              'Chuẩn hóa 43 tham số thương mại & trọng số AI động trong BusinessSettings lưu PostgreSQL, loại bỏ hardcode trong handler.',
+              'Khởi tạo mô hình dữ liệu PostgreSQL nền tảng và cùng nhóm 5 thành viên mở rộng lên 73 entities, 45 nhóm endpoint /api/v1/* và ma trận phân quyền RBAC động 88 permissions.',
+              'Áp dụng cơ chế cấu hình động qua IAdminBusinessSettings (43 tham số thương mại & trọng số AI lưu trong PostgreSQL) thay vì hardcode quy tắc nghiệp vụ trong handler.',
             ],
           },
           techFocus: ['.NET 8 Minimal API', 'MediatR CQRS', 'FluentValidation', 'EF Core 8', 'Dynamic RBAC'],
