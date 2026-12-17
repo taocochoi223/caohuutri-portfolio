@@ -115,7 +115,7 @@ describe('Cao Huu Tri Portfolio App', () => {
     );
     expect(screen.getByRole('link', { name: /^LinkedIn$/i })).toHaveAttribute(
       'href',
-      'https://www.linkedin.com/in/tr%C3%AD-cao-432773456/'
+      'https://www.linkedin.com/in/caohuutri'
     );
   });
 });

@@ -34,7 +34,7 @@ export const profile: ProfileData = {
   githubUrl: 'https://github.com/taocochoi223',
   githubHandle: '@taocochoi223',
   // Set your LinkedIn URL here when available (e.g. 'https://www.linkedin.com/in/caohuutri')
-  linkedinUrl: 'https://www.linkedin.com/in/tr%C3%AD-cao-432773456/',
+  linkedinUrl: 'https://www.linkedin.com/in/caohuutri',
   // Place your CV file at public/cv.pdf and set cvUrl: '/cv.pdf' to show the Download CV button.
   cvUrl: '',
   avatarUrl: '/avatar.jpg',
