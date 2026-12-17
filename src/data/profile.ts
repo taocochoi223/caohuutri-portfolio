@@ -20,8 +20,8 @@ export const profile: ProfileData = {
     vi: 'Sẵn sàng cho vị trí Backend .NET Developer',
   },
   heroSummary: {
-    en: 'Software Engineering graduate from FPT University and former FPT Software OJT Intern, ranking #1 contributor across two production-architected .NET 8 + PostgreSQL systems. I specialize in Clean Architecture, CQRS, concurrency-safe workflows, cloud/payment integrations, xUnit testing, and Docker deployment on Linux Cloud VPS — with practical React/TypeScript familiarity for API integration.',
-    vi: 'Kỹ sư Kỹ thuật Phần mềm tốt nghiệp Đại học FPT, từng thực tập OJT tại FPT Software và là #1 contributor ở hai hệ thống .NET 8 + PostgreSQL chuẩn production. Tôi chuyên sâu về Clean Architecture, CQRS, xử lý đồng thời, tích hợp thanh toán/cloud, kiểm thử xUnit và triển khai Docker trên Linux Cloud VPS — đồng thời phối hợp tích hợp API phía React/TypeScript.',
+    en: 'Software Engineering graduate from FPT University and former FPT Software OJT Intern, ranking #1 contributor across two production-architected .NET 8 + PostgreSQL systems. I specialize in Clean Architecture, CQRS, Microservices, concurrency-safe workflows, cloud/payment integrations, xUnit testing, and Docker deployment on Linux Cloud VPS — with practical React/TypeScript familiarity for API integration.',
+    vi: 'Kỹ sư Kỹ thuật Phần mềm tốt nghiệp Đại học FPT, từng thực tập OJT tại FPT Software và là #1 contributor ở hai hệ thống .NET 8 + PostgreSQL chuẩn production. Tôi chuyên sâu về Clean Architecture, CQRS, Microservices, xử lý đồng thời, tích hợp thanh toán/cloud, kiểm thử xUnit và triển khai Docker trên Linux Cloud VPS — đồng thời phối hợp tích hợp API phía React/TypeScript.',
   },
   location: {
     en: 'Ho Chi Minh City, Vietnam',
@@ -467,6 +467,7 @@ export const profile: ProfileData = {
       coreItems: ['.NET 8 Minimal API', 'ASP.NET Core Web API', 'Clean Architecture', 'CQRS (MediatR)', 'C#'],
       supportingItems: [
         '3-Tier / N-Tier Architecture',
+        'Microservices',
         'FluentValidation',
         'SignalR',
         'Hosted Background Workers',
