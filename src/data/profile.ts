@@ -200,12 +200,12 @@ export const profile: ProfileData = {
           },
           highlights: {
             en: [
-              'Bootstrapped HRConnect.Domain, Application, Infrastructure, and Presentation using .NET 8 Minimal APIs, MediatR 14.2, and FluentValidation.',
+              'Bootstrapped HRConnect.Domain, Application, Infrastructure, and Presentation using .NET 8 Minimal APIs, MediatR 14.2, and FluentValidation; defined Swagger/OpenAPI contracts, setup/API guides, and delivered sprint demos with instructors.',
               'Established the initial PostgreSQL data model and collaborated with the 5-member team to scale it to 73 domain entities, 45 /api/v1/* endpoint groups, and an 88-permission dynamic RBAC matrix.',
               'Followed dynamic configuration conventions via IAdminBusinessSettings (43 PostgreSQL-backed commercial & AI weight settings) to keep business rules out of hardcoded handlers.',
             ],
             vi: [
-              'Thiết kế khung Clean Architecture 4 tầng (Domain, Application, Infrastructure, Presentation) với .NET 8 Minimal APIs, MediatR 14.2 và FluentValidation.',
+              'Thiết kế khung Clean Architecture 4 tầng (Domain, Application, Infrastructure, Presentation) với .NET 8 Minimal APIs, MediatR 14.2, FluentValidation; chốt API contract (Swagger/OpenAPI), viết tài liệu API/setup cho nhóm và demo định kỳ với giảng viên hướng dẫn.',
               'Khởi tạo mô hình dữ liệu PostgreSQL nền tảng và cùng nhóm 5 thành viên mở rộng lên 73 entities, 45 nhóm endpoint /api/v1/* và ma trận phân quyền RBAC động 88 permissions.',
               'Áp dụng cơ chế cấu hình động qua IAdminBusinessSettings (43 tham số thương mại & trọng số AI lưu trong PostgreSQL) thay vì hardcode quy tắc nghiệp vụ trong handler.',
             ],
@@ -390,12 +390,12 @@ export const profile: ProfileData = {
             en: [
               'Built core Mobile App APIs: AuthController (11 endpoints: JWT, Google OAuth, OTP verification, Terms of Service tracking) and UsersController (11 endpoints: profiles, avatars, social following).',
               'Engineered unified NotificationService & NotificationsController (12 endpoints) combining SignalR real-time hubs, FirebaseAdmin (FCM) mobile push delivery, and Resend transactional/broadcast HTML emails.',
-              'Supported user-targeted and role-targeted notification routing along with real-time wardrobe, outfit, and community workflows.',
+              'Supported user-targeted and role-targeted notification routing along with direct API integration debugging for Mobile and Admin Web teammates.',
             ],
             vi: [
               'Xây dựng các API Mobile cốt lõi: AuthController (11 endpoints: JWT, Google OAuth, xác thực OTP, lưu điều khoản) và UsersController (11 endpoints: hồ sơ, avatar, theo dõi bạn bè).',
               'Thiết kế NotificationService & NotificationsController (12 endpoints) hợp nhất SignalR Hub realtime, FirebaseAdmin FCM (push notification Mobile) và Resend (email giao dịch/broadcast).',
-              'Hỗ trợ định tuyến thông báo theo người dùng hoặc nhóm vai trò, đồng bộ với các luồng tủ đồ, phối đồ và cộng đồng.',
+              'Hỗ trợ định tuyến thông báo theo người dùng hoặc nhóm vai trò, đồng thời trực tiếp hỗ trợ debug tích hợp API cùng đội Mobile và Web Admin.',
             ],
           },
           techFocus: ['AuthController (11)', 'UsersController (11)', 'SignalR', 'FirebaseAdmin FCM', 'Resend Email'],
@@ -535,21 +535,21 @@ export const profile: ProfileData = {
     {
       id: 'testing',
       title: {
-        en: 'Testing & Cross-Functional Delivery',
-        vi: 'Kiểm thử & Phối hợp End-to-End',
+        en: 'Testing & Team Collaboration',
+        vi: 'Kiểm thử & Làm việc nhóm',
       },
       description: {
-        en: 'Treating automated tests, architecture docs, and practical frontend API integration as part of reliable backend delivery.',
-        vi: 'Đề cao kiểm thử tự động, tài liệu kiến trúc và khả năng phối hợp tích hợp API phía Frontend để bàn giao tính năng trọn vẹn.',
+        en: 'Combining automated tests, clear API contracts/docs, and Agile team coordination to ship reliable features end-to-end.',
+        vi: 'Kết hợp kiểm thử tự động, tài liệu API rõ ràng và phối hợp nhóm theo Agile để bàn giao tính năng trọn vẹn.',
       },
-      coreItems: ['xUnit Unit & Integration Tests', 'Git-Flow', 'Clean Code'],
+      coreItems: ['xUnit Unit & Integration Tests', 'Git-Flow & PR Workflow', 'Agile / Scrum (GitHub, Excel)'],
       supportingItems: [
-        'PR Quality Gates',
-        'Architecture & ERD Docs',
-        'Audit Trail Logging',
+        'API Contract (Swagger/OpenAPI)',
+        'API & Setup Docs',
+        'Cross-Team FE/Mobile Debug',
+        'Sprint Review & Demo',
         'AI-Assisted Engineering (Testing & Review)',
         'React / TypeScript (API Integration)',
-        'TanStack Query & SignalR Client (Working Knowledge)',
       ],
     },
   ],
@@ -600,8 +600,8 @@ export const profile: ProfileData = {
         vi: 'FPT Software (TP.HCM) • Nhóm dự án HematologyLab',
       },
       description: {
-        en: 'Completed a 4-month enterprise OJT internship in the .NET track on the HematologyLab microservices platform (48 commits). Integrated Authentication & IAM APIs (JWT token attachment, email confirmation, role synchronization, RBAC Permission Dashboard) and built Admin Patient/Staff CRUD & role-assignment flows in React 18 + TypeScript + Axios.',
-        vi: 'Hoàn thành kỳ thực tập doanh nghiệp 4 tháng thuộc chương trình .NET trên nền tảng microservices HematologyLab (48 commits). Trực tiếp tích hợp API Authentication & IAM (gắn JWT token, xác nhận email, đồng bộ vai trò, Permission Dashboard) và xây dựng các luồng quản trị Bệnh nhân/Nhân sự (AdminPatientService, AdminStaffService) bằng React 18 + TypeScript + Axios.',
+        en: 'Completed a 4-month enterprise OJT internship in the .NET track on the HematologyLab microservices platform (48 commits), joining regular Sprint Reviews and feature demos with FPT Software mentors. Integrated Authentication & IAM APIs (JWT token attachment, email confirmation, role synchronization, RBAC Permission Dashboard) and built Admin Patient/Staff CRUD & role-assignment flows in React 18 + TypeScript + Axios.',
+        vi: 'Hoàn thành kỳ thực tập doanh nghiệp 4 tháng thuộc chương trình .NET trên nền tảng microservices HematologyLab (48 commits), tham gia Sprint Review và demo tính năng định kỳ cùng mentor FPT Software. Trực tiếp tích hợp API Authentication & IAM (gắn JWT token, xác nhận email, đồng bộ vai trò, Permission Dashboard) và xây dựng các luồng quản trị Bệnh nhân/Nhân sự (AdminPatientService, AdminStaffService) bằng React 18 + TypeScript + Axios.',
       },
       tags: ['FPT Software OJT', 'React 18 & TypeScript', 'IAM & RBAC Integration', 'Axios & TanStack Query', 'GitLab CI/Flow'],
     },
